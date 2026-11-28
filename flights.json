@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-11-28T16:03:50.770860+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-11-28T16:49:29.451086+00:00",
+  "flugzeuge": [
+    {
+      "flug": "TKJ7BX",
+      "typ": "B38M",
+      "hex": "4bbd02",
+      "registrierung": "TC-OHB",
+      "entfernung_km": 9.7,
+      "hoehe_m": 11278,
+      "geschwindigkeit_kmh": 921,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "PHBLP",
+      "typ": "Unbekannt",
+      "hex": "486904",
+      "registrierung": "",
+      "entfernung_km": 19.9,
+      "hoehe_m": 8534,
+      "geschwindigkeit_kmh": 425,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
