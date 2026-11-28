@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-11-28T21:26:49.030016+00:00",
-  "flugzeuge": [
-    {
-      "flug": "EZY34UQ",
-      "typ": "A20N",
-      "hex": "40757f",
-      "registrierung": "G-UZHP",
-      "entfernung_km": 12.3,
-      "hoehe_m": 11582,
-      "geschwindigkeit_kmh": 690,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "PBW12",
-      "typ": "EC45",
-      "hex": "3dd795",
-      "registrierung": "D-HBWV",
-      "entfernung_km": 13.1,
-      "hoehe_m": 808,
-      "geschwindigkeit_kmh": 191,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-11-28T22:13:21.465233+00:00",
+  "flugzeuge": []
 }
