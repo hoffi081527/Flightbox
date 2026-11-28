@@ -1,4 +1,65 @@
 {
-  "aktualisiert": "2026-11-28T17:30:04.509442+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-11-28T18:15:40.762240+00:00",
+  "flugzeuge": [
+    {
+      "flug": "KMM353",
+      "typ": "LJ60",
+      "hex": "4d2035",
+      "registrierung": "9H-AFJ",
+      "entfernung_km": 11.3,
+      "hoehe_m": 11278,
+      "geschwindigkeit_kmh": 923,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "DEBPF",
+      "typ": "P208",
+      "hex": "3d08d7",
+      "registrierung": "D-EBPF",
+      "entfernung_km": 13.2,
+      "hoehe_m": 1250,
+      "geschwindigkeit_kmh": 221,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "WZZ178",
+      "typ": "A21N",
+      "hex": "4d24ac",
+      "registrierung": "9H-WDO",
+      "entfernung_km": 17.8,
+      "hoehe_m": 11575,
+      "geschwindigkeit_kmh": 693,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "ITY109",
+      "typ": "A320",
+      "hex": "4ca900",
+      "registrierung": "EI-EID",
+      "entfernung_km": 20.0,
+      "hoehe_m": 11285,
+      "geschwindigkeit_kmh": 902,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
