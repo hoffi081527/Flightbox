@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-11-28T19:10:16.532829+00:00",
-  "flugzeuge": [
-    {
-      "flug": "BAW397",
-      "typ": "A21N",
-      "hex": "4080ea",
-      "registrierung": "G-TNEE",
-      "entfernung_km": 4.9,
-      "hoehe_m": 10371,
-      "geschwindigkeit_kmh": 751,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "RYR4HB",
-      "typ": "B38M",
-      "hex": "4cad2a",
-      "registrierung": "EI-HEV",
-      "entfernung_km": 14.2,
-      "hoehe_m": 11278,
-      "geschwindigkeit_kmh": 928,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-11-28T19:57:55.563393+00:00",
+  "flugzeuge": []
 }
