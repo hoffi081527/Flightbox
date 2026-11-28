@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-11-28T15:17:18.809673+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DEDHQ",
-      "typ": "RALL",
-      "hex": "3d0d5a",
-      "registrierung": "D-EDHQ",
-      "entfernung_km": 8.6,
-      "hoehe_m": 983,
-      "geschwindigkeit_kmh": 146,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-11-28T16:03:50.770860+00:00",
+  "flugzeuge": []
 }
