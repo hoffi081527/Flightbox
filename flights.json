@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-11-29T20:29:23.292632+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-11-29T21:18:25.285063+00:00",
+  "flugzeuge": [
+    {
+      "flug": "KLM1667",
+      "typ": "E190",
+      "hex": "484c52",
+      "registrierung": "PH-EZN",
+      "entfernung_km": 18.4,
+      "hoehe_m": 11887,
+      "geschwindigkeit_kmh": 845,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
