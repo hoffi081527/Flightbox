@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-11-29T22:07:19.089689+00:00",
-  "flugzeuge": [
-    {
-      "flug": "TAY402",
-      "typ": "B744",
-      "hex": "440a8c",
-      "registrierung": "OE-IFM",
-      "entfernung_km": 11.8,
-      "hoehe_m": 10363,
-      "geschwindigkeit_kmh": 852,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-11-29T22:52:00.115233+00:00",
+  "flugzeuge": []
 }
