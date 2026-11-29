@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-11-29T21:18:25.285063+00:00",
+  "aktualisiert": "2026-11-29T22:07:19.089689+00:00",
   "flugzeuge": [
     {
-      "flug": "KLM1667",
-      "typ": "E190",
-      "hex": "484c52",
-      "registrierung": "PH-EZN",
-      "entfernung_km": 18.4,
-      "hoehe_m": 11887,
-      "geschwindigkeit_kmh": 845,
+      "flug": "TAY402",
+      "typ": "B744",
+      "hex": "440a8c",
+      "registrierung": "OE-IFM",
+      "entfernung_km": 11.8,
+      "hoehe_m": 10363,
+      "geschwindigkeit_kmh": 852,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
