@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-11-29T18:52:06.709748+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-11-29T19:40:37.165210+00:00",
+  "flugzeuge": [
+    {
+      "flug": "NSZ2885",
+      "typ": "B38M",
+      "hex": "4aca94",
+      "registrierung": "SE-RTT",
+      "entfernung_km": 2.6,
+      "hoehe_m": 10973,
+      "geschwindigkeit_kmh": 919,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
