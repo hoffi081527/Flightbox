@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-11-29T06:04:28.993902+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-11-29T07:11:33.945039+00:00",
+  "flugzeuge": [
+    {
+      "flug": "NCR809",
+      "typ": "B744",
+      "hex": "acb84d",
+      "registrierung": "N919CA",
+      "entfernung_km": 9.6,
+      "hoehe_m": 9754,
+      "geschwindigkeit_kmh": 835,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
