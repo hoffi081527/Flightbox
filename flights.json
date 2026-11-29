@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-11-29T08:21:00.900382+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-11-29T09:13:06.064030+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EXS64WC",
+      "typ": "Unbekannt",
+      "hex": "408357",
+      "registrierung": "",
+      "entfernung_km": 19.8,
+      "hoehe_m": 10660,
+      "geschwindigkeit_kmh": 883,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
