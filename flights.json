@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-11-29T16:30:39.472963+00:00",
-  "flugzeuge": [
-    {
-      "flug": "PHACA",
-      "typ": "BE9L",
-      "hex": "485f96",
-      "registrierung": "PH-ACA",
-      "entfernung_km": 16.3,
-      "hoehe_m": 7300,
-      "geschwindigkeit_kmh": 436,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-11-29T17:19:18.174162+00:00",
+  "flugzeuge": []
 }
