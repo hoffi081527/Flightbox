@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-11-30T22:28:26.661034+00:00",
-  "flugzeuge": [
-    {
-      "flug": "ABR8TT",
-      "typ": "AT76",
-      "hex": "4cabc5",
-      "registrierung": "EI-GUO",
-      "entfernung_km": 19.1,
-      "hoehe_m": 6203,
-      "geschwindigkeit_kmh": 423,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-11-30T23:29:55.029339+00:00",
+  "flugzeuge": []
 }
