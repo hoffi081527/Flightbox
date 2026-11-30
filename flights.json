@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-11-30T14:54:31.881464+00:00",
-  "flugzeuge": [
-    {
-      "flug": "OCN619",
-      "typ": "A320",
-      "hex": "3c66b4",
-      "registrierung": "D-AIUT",
-      "entfernung_km": 14.1,
-      "hoehe_m": 7132,
-      "geschwindigkeit_kmh": 729,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-11-30T15:49:39.547589+00:00",
+  "flugzeuge": []
 }
