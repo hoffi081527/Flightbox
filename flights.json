@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-11-30T12:31:39.818173+00:00",
-  "flugzeuge": [
-    {
-      "flug": "OEGIE",
-      "typ": "C25B",
-      "hex": "440536",
-      "registrierung": "OE-GIE",
-      "entfernung_km": 17.2,
-      "hoehe_m": 8992,
-      "geschwindigkeit_kmh": 803,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-11-30T13:55:38.498988+00:00",
+  "flugzeuge": []
 }
