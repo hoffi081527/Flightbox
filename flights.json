@@ -1,20 +1,20 @@
 {
-  "aktualisiert": "2026-11-30T09:00:04.183406+00:00",
+  "aktualisiert": "2026-11-30T10:16:54.628378+00:00",
   "flugzeuge": [
     {
-      "flug": "BAW665",
-      "typ": "A20N",
-      "hex": "4081a1",
-      "registrierung": "G-TTSB",
-      "entfernung_km": 12.4,
-      "hoehe_m": 10973,
-      "geschwindigkeit_kmh": 785,
+      "flug": "SWR4EQ",
+      "typ": "E290",
+      "hex": "4b028e",
+      "registrierung": "HB-AZE",
+      "entfernung_km": 10.6,
+      "hoehe_m": 8839,
+      "geschwindigkeit_kmh": 874,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
-      "foto": "https://t.plnspttrs.net/27996/2010091_c43648f8e2_280.jpg",
-      "fotograf": "Gerrit Griem",
-      "foto_link": "https://www.planespotters.net/photo/2010091/g-ttsb-british-airways-airbus-a320-251n?utm_source=api"
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
     }
   ]
 }
