@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-11-30T15:49:39.547589+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-11-30T16:44:54.217953+00:00",
+  "flugzeuge": [
+    {
+      "flug": "TAY535",
+      "typ": "B744",
+      "hex": "4408fd",
+      "registrierung": "OE-IFB",
+      "entfernung_km": 19.8,
+      "hoehe_m": 10973,
+      "geschwindigkeit_kmh": 826,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
