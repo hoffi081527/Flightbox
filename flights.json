@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-01T00:21:12.348388+00:00",
-  "flugzeuge": [
-    {
-      "flug": "MFX7619",
-      "typ": "B763",
-      "hex": "507c8e",
-      "registrierung": "UK67009",
-      "entfernung_km": 7.2,
-      "hoehe_m": 10371,
-      "geschwindigkeit_kmh": 767,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-01T02:23:56.696194+00:00",
+  "flugzeuge": []
 }
