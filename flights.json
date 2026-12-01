@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-01T02:23:56.696194+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-01T04:29:00.311029+00:00",
+  "flugzeuge": [
+    {
+      "flug": "SRR7610",
+      "typ": "B763",
+      "hex": "45cf21",
+      "registrierung": "OY-SYA",
+      "entfernung_km": 8.3,
+      "hoehe_m": 11887,
+      "geschwindigkeit_kmh": 892,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
