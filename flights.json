@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-02T11:53:14.640395+00:00",
+  "aktualisiert": "2026-12-02T13:40:28.505696+00:00",
   "flugzeuge": [
     {
-      "flug": "N1209G",
-      "typ": "GL7T",
-      "hex": "a0574c",
-      "registrierung": "N1209G",
-      "entfernung_km": 10.7,
-      "hoehe_m": 13106,
-      "geschwindigkeit_kmh": 869,
+      "flug": "DLH68H",
+      "typ": "A321",
+      "hex": "3c648c",
+      "registrierung": "D-AIDL",
+      "entfernung_km": 14.3,
+      "hoehe_m": 6058,
+      "geschwindigkeit_kmh": 687,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
