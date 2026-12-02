@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-02T21:34:14.495051+00:00",
-  "flugzeuge": [
-    {
-      "flug": "EWG3HN",
-      "typ": "A20N",
-      "hex": "3c55c8",
-      "registrierung": "D-AENH",
-      "entfernung_km": 17.0,
-      "hoehe_m": 3688,
-      "geschwindigkeit_kmh": 577,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-02T23:24:38.447737+00:00",
+  "flugzeuge": []
 }
