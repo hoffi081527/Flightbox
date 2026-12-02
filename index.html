@@ -944,6 +944,106 @@ laden();
 setInterval(laden, 30000);
 
 </script>
+<style>
+  #flugwechsel {
+    display: grid;
+    place-items: center;
+    min-height: 65px;
+  }
 
+  #flugwechsel > * {
+    grid-area: 1 / 1;
+    transition: opacity 0.6s ease;
+  }
+
+  #airlinelogo {
+    width: 75%;
+    max-width: 180px;
+    height: 65px;
+    object-fit: contain;
+    opacity: 0;
+  }
+</style>
+
+<script>
+(function() {
+  var flug = document.getElementById("flug");
+  var rahmen = document.createElement("div");
+  rahmen.id = "flugwechsel";
+  flug.parentNode.insertBefore(rahmen, flug);
+  rahmen.appendChild(flug);
+
+  var logo = document.createElement("img");
+  logo.id = "airlinelogo";
+  logo.alt = "";
+  rahmen.appendChild(logo);
+
+  var basis =
+    "https://cdn.jsdelivr.net/gh/spydogenesis/airlines-logo@main/";
+
+  var mapping = {};
+  var letzterCode = "";
+  var bereit = false;
+  var logoAktiv = false;
+
+  function umschalten(aktiv) {
+    logoAktiv = aktiv;
+    flug.style.opacity = aktiv ? "0" : "1";
+    logo.style.opacity = aktiv ? "1" : "0";
+  }
+
+  function logoPruefen() {
+    var code = flug.textContent.trim()
+      .toUpperCase().substring(0, 3);
+
+    var iata = mapping[code] || "";
+
+    if (iata === letzterCode) return;
+
+    letzterCode = iata;
+    bereit = false;
+    umschalten(false);
+
+    logo.onload = function() {
+      bereit = true;
+    };
+
+    logo.onerror = function() {
+      bereit = false;
+      umschalten(false);
+    };
+
+    if (iata) {
+      logo.src = basis +
+        "airlines-logo/200x200_v2/" +
+        encodeURIComponent(iata) + ".png";
+    } else {
+      logo.removeAttribute("src");
+    }
+  }
+
+  fetch(basis + "icao-iata-mapping.json")
+    .then(function(r) {
+      return r.json();
+    })
+    .then(function(daten) {
+      mapping = daten;
+      logoPruefen();
+    })
+    .catch(function() {});
+
+  new MutationObserver(logoPruefen)
+    .observe(flug, {
+      childList: true,
+      characterData: true,
+      subtree: true
+    });
+
+  setInterval(function() {
+    logoPruefen();
+    umschalten(bereit && !logoAktiv);
+  }, 5000);
+})();
+</script>
 </body>
 </html>
