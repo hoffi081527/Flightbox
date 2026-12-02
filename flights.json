@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-02T19:33:37.539984+00:00",
+  "aktualisiert": "2026-12-02T21:34:14.495051+00:00",
   "flugzeuge": [
     {
-      "flug": "DLH7C",
-      "typ": "A320",
-      "hex": "3c6754",
-      "registrierung": "D-AIZT",
-      "entfernung_km": 13.7,
-      "hoehe_m": 5875,
-      "geschwindigkeit_kmh": 669,
+      "flug": "EWG3HN",
+      "typ": "A20N",
+      "hex": "3c55c8",
+      "registrierung": "D-AENH",
+      "entfernung_km": 17.0,
+      "hoehe_m": 3688,
+      "geschwindigkeit_kmh": 577,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
