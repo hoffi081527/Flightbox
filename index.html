@@ -108,6 +108,11 @@
       max-height: 30vh;
     }
   }
+  #flightHeader {display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin-bottom:10px;}
+  #flightHeader h1 {grid-column:2;margin:0;}
+  #dailyCount {justify-self:end;color:#39ff88;font-size:clamp(11px,1.5vw,19px);white-space:nowrap;}
+  @media(max-width:600px){#flightHeader{grid-template-columns:1fr auto;}#flightHeader h1{grid-column:1;text-align:left;}}
+  #radarLegend {display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;font-size:11px;padding:4px;}
   #miniRadar {width:100%;height:clamp(65px,17vh,190px);display:block;}
   #radarTile {cursor:pointer;color:white;font-family:inherit;}
   #radarTile .label {margin-bottom:2px;}
@@ -123,7 +128,7 @@
 
 <body>
 
-<h1>FLIGHTBOX ROHRBACH</h1>
+<header id="flightHeader"><h1>FLIGHTBOX ROHRBACH</h1><span id="dailyCount" title="Heute in 27,8 km erfasste individuelle Flugzeuge">Heute: 0</span></header>
 
 <div class="grid">
 
@@ -199,6 +204,7 @@
     <button id="radarClose" type="button" aria-label="Schließen">✕</button>
   </div>
   <div id="radarMessage"></div>
+  <div id="radarLegend"><span style="color:#ef4444">● &lt;1.000 m</span><span style="color:#f59e0b">● 1.000–3.000 m</span><span style="color:#eab308">● 3.000–6.000 m</span><span style="color:#22c55e">● 6.000–9.000 m</span><span style="color:#38bdf8">● ab 9.000 m</span><span style="color:#b5cad9">● unbekannt</span></div>
   <svg id="bigRadar" viewBox="0 0 600 600"></svg>
   <div id="radarInfo">Flugzeug antippen für Details</div>
 </div>
@@ -724,6 +730,37 @@ function keinFlugzeug() {
 // Flugdaten laden
 
 var laedt = false;
+var tagesKey = "flightbox-rohrbach-count-v1";
+var tag = "", gesehen = new Set();
+function datumRohrbach(){
+  return new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+}
+function zaehler(flieger){
+  var heute=datumRohrbach();
+  if(tag!==heute){tag=heute;gesehen=new Set();}
+  try {var alt=JSON.parse(localStorage.getItem(tagesKey)||"null");if(alt && alt.tag===tag && Array.isArray(alt.ids))alt.ids.forEach(function(id){gesehen.add(id);});}catch(e){}
+  flieger.forEach(function(f){if(Number.isFinite(f.dst)&&f.dst>=0&&f.dst<=15&&f.hex)gesehen.add(String(f.hex).trim().toLowerCase());});
+  try {localStorage.setItem(tagesKey,JSON.stringify({tag:tag,ids:Array.from(gesehen)}));}catch(e){}
+  anzeigen("dailyCount","Heute: "+gesehen.size);
+}
+zaehler([]);
+setInterval(function(){zaehler([]);},10000);
+var spuren=new Map();
+function hoehenfarbe(f){
+  var h=f.alt_baro==="ground"?0:(Number.isFinite(f.alt_baro)?f.alt_baro*0.3048:NaN);
+  return !Number.isFinite(h)?"#b5cad9":h<1000?"#ef4444":h<3000?"#f59e0b":h<6000?"#eab308":h<9000?"#22c55e":"#38bdf8";
+}
+function spurenSpeichern(flieger){
+  var jetzt=Date.now();
+  spuren.forEach(function(p,id){p=p.filter(function(v){return jetzt-v.t<=300000;});if(p.length)spuren.set(id,p);else spuren.delete(id);});
+  flieger.forEach(function(f){
+    if(!f.hex||!Number.isFinite(f.dst)||f.dst<0||!Number.isFinite(f.dir))return;
+    var id=String(f.hex).toLowerCase(), p=spuren.get(id)||[], a=f.dir*Math.PI/180, d=f.dst*1.852;
+    var v={x:Math.sin(a)*d,y:-Math.cos(a)*d,t:jetzt,c:hoehenfarbe(f)};
+    var last=p[p.length-1];
+    if(!last||jetzt-last.t>=20000){p.push(v);spuren.set(id,p);}
+  });
+}
 
 function laden() {
 
@@ -759,6 +796,8 @@ function laden() {
 
       var daten = JSON.parse(xhr.responseText);
       var flugzeuge = daten.ac || [];
+      zaehler(flugzeuge);
+      spurenSpeichern(flugzeuge);
 
       flugzeuge.sort(function(a, b) {
         return Number(a.dst == null ? 9999 : a.dst)
@@ -893,6 +932,22 @@ function radarZeichnen(id, flieger, km) {
   el("line",{x1:c,y1:c,x2:c,y2:c-r,stroke:"#39ff88","stroke-width":klein?1.7:2.5,opacity:0.9},null,sweep);
   el("animateTransform",{attributeName:"transform",type:"rotate",from:"0 "+c+" "+c,to:"360 "+c+" "+c,dur:"5s",repeatCount:"indefinite"},null,sweep);
   el("path",{d:"M-9 0 L0 -9 L9 0 L6 0 V8 H-6 V0 Z",fill:"#ffffff",transform:"translate("+c+" "+c+")"});
+  if(!klein){
+    var defs=el("defs",{}), clip=el("clipPath",{id:"spurClip"},null,defs);
+    el("circle",{cx:c,cy:c,r:r},null,clip);
+    var spurLayer=el("g",{"clip-path":"url(#spurClip)","pointer-events":"none"});
+    var jetzt=Date.now();
+    flieger.forEach(function(f){
+      if(!f.hex||!Number.isFinite(f.dst)||f.dst*1.852>km+0.001||!Number.isFinite(f.dir))return;
+      var p=(spuren.get(String(f.hex).toLowerCase())||[]).filter(function(v){return jetzt-v.t<=300000;});
+      var a=f.dir*Math.PI/180,d=f.dst*1.852;
+      p=p.concat([{x:Math.sin(a)*d,y:-Math.cos(a)*d,t:jetzt,c:hoehenfarbe(f)}]);
+      for(var i=1;i<p.length;i++){
+        var u=p[i-1],v=p[i];if(v.t-u.t>90000)continue;
+        el("line",{x1:c+u.x/km*r,y1:c+u.y/km*r,x2:c+v.x/km*r,y2:c+v.y/km*r,stroke:v.c,"stroke-width":2,"stroke-linecap":"round",opacity:Math.max(0.08,0.85*(1-(jetzt-u.t)/300000))},null,spurLayer);
+      }
+    });
+  }
   var count=0;
   flieger.forEach(function(f){
     if(typeof f.dst!=="number" || typeof f.dir!=="number" || !isFinite(f.dst) || !isFinite(f.dir) || f.dst<0 || f.dst*1.852>km+0.001) return;
@@ -902,8 +957,8 @@ function radarZeichnen(id, flieger, km) {
     var g=el("g",{transform:"translate("+x+" "+y+")",cursor:klein?"inherit":"pointer"});
     var track=typeof f.track==="number"?f.track:(typeof f.true_heading==="number"?f.true_heading:null);
     el("circle",{r:14,fill:"transparent"},null,g);
-    if(track===null) el("circle",{r:5,fill:"#f9d65c"},null,g);
-    else el("path",{d:"M0 -13 L3 -3 L13 4 L13 7 L3 4 L2 10 L6 13 L6 15 L0 13 L-6 15 L-6 13 L-2 10 L-3 4 L-13 7 L-13 4 L-3 -3 Z",fill:"#f9d65c",transform:"rotate("+track+")"},null,g);
+    if(track===null) el("circle",{r:5,fill:hoehenfarbe(f)},null,g);
+    else el("path",{d:"M0 -13 L3 -3 L13 4 L13 7 L3 4 L2 10 L6 13 L6 15 L0 13 L-6 15 L-6 13 L-2 10 L-3 4 L-13 7 L-13 4 L-3 -3 Z",fill:hoehenfarbe(f),transform:"rotate("+track+")"},null,g);
     if(!klein){
       var ruf = (f.flight||"").trim().toUpperCase();
       var name = airlines[ruf.substring(0,3)] || ruf || f.r || f.hex || "Unbekannt";
@@ -925,7 +980,7 @@ function radarLaden(){
   x.onload=function(){
     if(!radarOffen||radarAnfrage!==x)return;
     radarAnfrage=null;
-    try {if(x.status!==200)throw Error(); var data=JSON.parse(x.responseText); if(!Array.isArray(data.ac))throw Error(); var n=radarZeichnen("bigRadar",data.ac,km); anzeigen("radarMessage",n+" Flugzeuge mit Position · "+new Date(data.now||Date.now()).toLocaleTimeString("de-DE"));}
+    try {if(x.status!==200)throw Error(); var data=JSON.parse(x.responseText); if(!Array.isArray(data.ac))throw Error(); spurenSpeichern(data.ac); var n=radarZeichnen("bigRadar",data.ac,km); anzeigen("radarMessage",n+" Flugzeuge mit Position · "+new Date(data.now||Date.now()).toLocaleTimeString("de-DE"));}
     catch(e){anzeigen("radarMessage","Radarabruf fehlgeschlagen – letzter Stand");}
   };
   x.onerror=x.ontimeout=function(){if(radarAnfrage===x){radarAnfrage=null;anzeigen("radarMessage","Radarabruf fehlgeschlagen – letzter Stand");}};
