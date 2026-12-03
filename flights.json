@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-03T06:03:14.478915+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DLA4AC",
-      "typ": "E190",
-      "hex": "3009b7",
-      "registrierung": "I-JENI",
-      "entfernung_km": 19.8,
-      "hoehe_m": 6149,
-      "geschwindigkeit_kmh": 757,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-03T08:27:36.997011+00:00",
+  "flugzeuge": []
 }
