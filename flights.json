@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-03T21:27:35.831593+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-03T23:08:41.894026+00:00",
+  "flugzeuge": [
+    {
+      "flug": "WZZ21KP",
+      "typ": "A21N",
+      "hex": "4d201f",
+      "registrierung": "9H-WNR",
+      "entfernung_km": 10.1,
+      "hoehe_m": 9936,
+      "geschwindigkeit_kmh": 819,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
