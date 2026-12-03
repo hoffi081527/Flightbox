@@ -996,7 +996,7 @@ setInterval(laden, 30000);
     var code = flug.textContent.trim()
       .toUpperCase().substring(0, 3);
 
-    var iata = mapping[code] || "";
+    var iata = code === "DLH" ? "LH" : (mapping[code] || "");
 
     if (iata === letzterCode) return;
 
