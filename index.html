@@ -1027,7 +1027,11 @@ setInterval(laden, 30000);
       return r.json();
     })
     .then(function(daten) {
-      mapping = daten;
+      
+mapping["DLH"] = "LH";
+mapping["CLH"] = "LH";
+mapping["LHX"] = "LH";
+mapping["GEC"] = "LH";
       logoPruefen();
     })
     .catch(function() {});
