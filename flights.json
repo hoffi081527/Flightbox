@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-04T09:06:02.304306+00:00",
-  "flugzeuge": [
-    {
-      "flug": "NAF25",
-      "typ": "C130",
-      "hex": "480c04",
-      "registrierung": "G-275",
-      "entfernung_km": 18.0,
-      "hoehe_m": 6988,
-      "geschwindigkeit_kmh": 508,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-04T10:13:32.844478+00:00",
+  "flugzeuge": []
 }
