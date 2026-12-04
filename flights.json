@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-04T14:46:14.053641+00:00",
-  "flugzeuge": [
-    {
-      "flug": "QTR61E",
-      "typ": "B788",
-      "hex": "06a0a9",
-      "registrierung": "A7-BCE",
-      "entfernung_km": 16.6,
-      "hoehe_m": 11887,
-      "geschwindigkeit_kmh": 851,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-04T15:45:03.683720+00:00",
+  "flugzeuge": []
 }
