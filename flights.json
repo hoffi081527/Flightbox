@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-04T17:37:57.512275+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-04T18:33:53.271370+00:00",
+  "flugzeuge": [
+    {
+      "flug": "CTN82W",
+      "typ": "Unbekannt",
+      "hex": "501c59",
+      "registrierung": "",
+      "entfernung_km": 17.9,
+      "hoehe_m": 11278,
+      "geschwindigkeit_kmh": 793,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
