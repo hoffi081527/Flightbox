@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-12-04T06:35:35.239915+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DLH3C",
-      "typ": "A320",
-      "hex": "3c6746",
-      "registrierung": "D-AIZF",
-      "entfernung_km": 18.8,
-      "hoehe_m": 6706,
-      "geschwindigkeit_kmh": 696,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "WZZ107",
-      "typ": "A21N",
-      "hex": "4d2490",
-      "registrierung": "9H-WDJ",
-      "entfernung_km": 18.9,
-      "hoehe_m": 10973,
-      "geschwindigkeit_kmh": 805,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-04T08:01:39.224847+00:00",
+  "flugzeuge": []
 }
