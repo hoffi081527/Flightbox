@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-04T10:13:32.844478+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-04T11:11:37.297654+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EWG1UL",
+      "typ": "A319",
+      "hex": "3c5ef6",
+      "registrierung": "D-AGWV",
+      "entfernung_km": 12.8,
+      "hoehe_m": 6386,
+      "geschwindigkeit_kmh": 717,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
