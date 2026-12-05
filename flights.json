@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-05T04:36:54.608204+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-05T05:32:18.378742+00:00",
+  "flugzeuge": [
+    {
+      "flug": "BCS4958",
+      "typ": "A306",
+      "hex": "3c542f",
+      "registrierung": "D-AEAO",
+      "entfernung_km": 11.4,
+      "hoehe_m": 7315,
+      "geschwindigkeit_kmh": 868,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
