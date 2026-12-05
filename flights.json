@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-05T10:27:35.040170+00:00",
+  "aktualisiert": "2026-12-05T11:23:05.313730+00:00",
   "flugzeuge": [
     {
-      "flug": "DLA311",
-      "typ": "E195",
-      "hex": "3006b5",
-      "registrierung": "I-ADJU",
-      "entfernung_km": 17.4,
-      "hoehe_m": 6363,
-      "geschwindigkeit_kmh": 669,
+      "flug": "MEA216",
+      "typ": "A21N",
+      "hex": "500213",
+      "registrierung": "T7-ME8",
+      "entfernung_km": 9.4,
+      "hoehe_m": 10058,
+      "geschwindigkeit_kmh": 787,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
