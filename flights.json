@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-12-05T08:36:30.792097+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DLH507",
-      "typ": "B748",
-      "hex": "3c4b2f",
-      "registrierung": "D-ABYO",
-      "entfernung_km": 9.4,
-      "hoehe_m": 6248,
-      "geschwindigkeit_kmh": 732,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "KLC63V",
-      "typ": "E295",
-      "hex": "486493",
-      "registrierung": "PH-NXJ",
-      "entfernung_km": 17.7,
-      "hoehe_m": 11887,
-      "geschwindigkeit_kmh": 815,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-05T09:29:56.587714+00:00",
+  "flugzeuge": []
 }
