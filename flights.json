@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-05T17:23:32.557762+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-05T18:07:07.170131+00:00",
+  "flugzeuge": [
+    {
+      "flug": "THY3ZL",
+      "typ": "B739",
+      "hex": "4bab26",
+      "registrierung": "TC-JYF",
+      "entfernung_km": 11.1,
+      "hoehe_m": 10668,
+      "geschwindigkeit_kmh": 813,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
