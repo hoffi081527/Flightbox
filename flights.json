@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-05T09:29:56.587714+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-05T10:27:35.040170+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DLA311",
+      "typ": "E195",
+      "hex": "3006b5",
+      "registrierung": "I-ADJU",
+      "entfernung_km": 17.4,
+      "hoehe_m": 6363,
+      "geschwindigkeit_kmh": 669,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
