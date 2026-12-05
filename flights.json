@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-05T06:25:30.473828+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-05T07:43:58.921265+00:00",
+  "flugzeuge": [
+    {
+      "flug": "CFG1NA",
+      "typ": "E190",
+      "hex": "3c4965",
+      "registrierung": "D-ABKE",
+      "entfernung_km": 14.2,
+      "hoehe_m": 6020,
+      "geschwindigkeit_kmh": 734,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
