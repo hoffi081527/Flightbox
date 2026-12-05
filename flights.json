@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-05T13:20:40.331801+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DMSFA",
-      "typ": "FK14",
-      "hex": "3ff0dc",
-      "registrierung": "D-MSFA",
-      "entfernung_km": 12.5,
-      "hoehe_m": 1113,
-      "geschwindigkeit_kmh": 211,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-05T14:23:17.301091+00:00",
+  "flugzeuge": []
 }
