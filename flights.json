@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-12-05T19:44:50.005457+00:00",
-  "flugzeuge": [
-    {
-      "flug": "SVA129",
-      "typ": "Unbekannt",
-      "hex": "716ffc",
-      "registrierung": "",
-      "entfernung_km": 7.7,
-      "hoehe_m": 10973,
-      "geschwindigkeit_kmh": 840,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "MSR524",
-      "typ": "A332",
-      "hex": "0100a2",
-      "registrierung": "SU-GCE",
-      "entfernung_km": 10.2,
-      "hoehe_m": 11582,
-      "geschwindigkeit_kmh": 857,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-05T20:31:48.100811+00:00",
+  "flugzeuge": []
 }
