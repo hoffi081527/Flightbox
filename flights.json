@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-12-05T15:05:57.116265+00:00",
-  "flugzeuge": [
-    {
-      "flug": "OCN619",
-      "typ": "A320",
-      "hex": "3c66e7",
-      "registrierung": "D-AIWG",
-      "entfernung_km": 8.1,
-      "hoehe_m": 6073,
-      "geschwindigkeit_kmh": 723,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "DMOMO",
-      "typ": "Unbekannt",
-      "hex": "3ffc4a",
-      "registrierung": "",
-      "entfernung_km": 16.2,
-      "hoehe_m": 1722,
-      "geschwindigkeit_kmh": 150,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-05T15:50:08.033135+00:00",
+  "flugzeuge": []
 }
