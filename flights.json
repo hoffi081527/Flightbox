@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-05T23:28:50.585780+00:00",
-  "flugzeuge": [
-    {
-      "flug": "SVA118",
-      "typ": "B789",
-      "hex": "71002b",
-      "registrierung": "HZ-ARC",
-      "entfernung_km": 7.1,
-      "hoehe_m": 11270,
-      "geschwindigkeit_kmh": 879,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "https://t.plnspttrs.net/02679/1984362_2d8221e7cd_280.jpg",
-      "fotograf": "CAN-gyAviation",
-      "foto_link": "https://www.planespotters.net/photo/1984362/hz-arc-saudia-boeing-787-9-dreamliner?utm_source=api"
-    }
-  ]
+  "aktualisiert": "2026-12-06T00:10:55.697633+00:00",
+  "flugzeuge": []
 }
