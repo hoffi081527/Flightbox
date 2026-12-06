@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-06T14:30:05.722996+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DLA251",
-      "typ": "E195",
-      "hex": "3003ae",
-      "registrierung": "I-ADJN",
-      "entfernung_km": 14.0,
-      "hoehe_m": 4991,
-      "geschwindigkeit_kmh": 610,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-06T15:16:09.745465+00:00",
+  "flugzeuge": []
 }
