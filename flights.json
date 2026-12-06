@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-06T22:17:25.326965+00:00",
-  "flugzeuge": [
-    {
-      "flug": "EZY47TW",
-      "typ": "A20N",
-      "hex": "408053",
-      "registrierung": "G-UZLX",
-      "entfernung_km": 2.9,
-      "hoehe_m": 11590,
-      "geschwindigkeit_kmh": 774,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-06T23:02:10.983587+00:00",
+  "flugzeuge": []
 }
