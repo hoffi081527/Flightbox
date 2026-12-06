@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-06T07:38:31.235574+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-06T08:31:00.840755+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EFD2F",
+      "typ": "C25M",
+      "hex": "3e225d",
+      "registrierung": "D-IEFD",
+      "entfernung_km": 14.0,
+      "hoehe_m": 3018,
+      "geschwindigkeit_kmh": 552,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "PGT64YM",
+      "typ": "A21N",
+      "hex": "4bc88e",
+      "registrierung": "TC-RDN",
+      "entfernung_km": 14.7,
+      "hoehe_m": 10973,
+      "geschwindigkeit_kmh": 790,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
