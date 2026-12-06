@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-06T16:45:45.358967+00:00",
+  "aktualisiert": "2026-12-06T17:28:51.575761+00:00",
   "flugzeuge": [
     {
-      "flug": "RYR8WT",
-      "typ": "B38M",
-      "hex": "4cae9d",
-      "registrierung": "EI-IKW",
-      "entfernung_km": 8.9,
-      "hoehe_m": 9555,
-      "geschwindigkeit_kmh": 700,
+      "flug": "ANE56CP",
+      "typ": "CRJX",
+      "hex": "344195",
+      "registrierung": "EC-LOJ",
+      "entfernung_km": 7.4,
+      "hoehe_m": 4572,
+      "geschwindigkeit_kmh": 569,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
