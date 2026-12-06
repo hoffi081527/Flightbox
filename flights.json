@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-06T19:05:15.639192+00:00",
-  "flugzeuge": [
-    {
-      "flug": "CJT1894",
-      "typ": "CH7A",
-      "hex": "c023e4",
-      "registrierung": "C-FNPJ",
-      "entfernung_km": 10.4,
-      "hoehe_m": 10973,
-      "geschwindigkeit_kmh": 759,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-06T19:56:21.485077+00:00",
+  "flugzeuge": []
 }
