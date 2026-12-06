@@ -1,20 +1,20 @@
 {
-  "aktualisiert": "2026-12-06T09:24:16.621901+00:00",
+  "aktualisiert": "2026-12-06T10:17:42.843899+00:00",
   "flugzeuge": [
     {
-      "flug": "DLH1C",
-      "typ": "E195",
-      "hex": "300a7c",
-      "registrierung": "I-ENJB",
-      "entfernung_km": 17.2,
-      "hoehe_m": 6401,
-      "geschwindigkeit_kmh": 650,
+      "flug": "UAE7CN",
+      "typ": "A388",
+      "hex": "8963e6",
+      "registrierung": "A6-EOI",
+      "entfernung_km": 18.4,
+      "hoehe_m": 11278,
+      "geschwindigkeit_kmh": 912,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
+      "foto": "https://t.plnspttrs.net/09905/1963389_49f82641ce_280.jpg",
+      "fotograf": "cameron whittle",
+      "foto_link": "https://www.planespotters.net/photo/1963389/a6-eoi-emirates-airbus-a380-861?utm_source=api"
     }
   ]
 }
