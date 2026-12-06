@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-06T12:41:57.169389+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-06T13:46:58.995443+00:00",
+  "flugzeuge": [
+    {
+      "flug": "WUK778",
+      "typ": "A21N",
+      "hex": "407fc2",
+      "registrierung": "G-WUKV",
+      "entfernung_km": 16.2,
+      "hoehe_m": 10980,
+      "geschwindigkeit_kmh": 742,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "N18EU",
+      "typ": "Unbekannt",
+      "hex": "a13eca",
+      "registrierung": "",
+      "entfernung_km": 19.1,
+      "hoehe_m": 579,
+      "geschwindigkeit_kmh": 324,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
