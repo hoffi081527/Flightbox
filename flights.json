@@ -1,4 +1,80 @@
 {
-  "aktualisiert": "2026-12-06T11:09:18.604968+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-06T11:54:42.236635+00:00",
+  "flugzeuge": [
+    {
+      "flug": "MNS561",
+      "typ": "A320",
+      "hex": "4d2397",
+      "registrierung": "9H-MSA",
+      "entfernung_km": 6.2,
+      "hoehe_m": 10668,
+      "geschwindigkeit_kmh": 882,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "ITY107",
+      "typ": "A21N",
+      "hex": "4cae19",
+      "registrierung": "EI-HXC",
+      "entfernung_km": 11.1,
+      "hoehe_m": 11887,
+      "geschwindigkeit_kmh": 870,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "DKORB",
+      "typ": "Unbekannt",
+      "hex": "3ec2a3",
+      "registrierung": "",
+      "entfernung_km": 11.4,
+      "hoehe_m": 1082,
+      "geschwindigkeit_kmh": 156,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "DKBUU",
+      "typ": "SF25",
+      "hex": "3e60b0",
+      "registrierung": "D-KBUU",
+      "entfernung_km": 11.6,
+      "hoehe_m": 1067,
+      "geschwindigkeit_kmh": 143,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "GFA008",
+      "typ": "B789",
+      "hex": "89408e",
+      "registrierung": "A9C-FD",
+      "entfernung_km": 17.6,
+      "hoehe_m": 11422,
+      "geschwindigkeit_kmh": 933,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
