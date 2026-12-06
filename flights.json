@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-06T20:38:57.163307+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-06T21:28:46.087503+00:00",
+  "flugzeuge": [
+    {
+      "flug": "KLM1667",
+      "typ": "E190",
+      "hex": "485875",
+      "registrierung": "PH-EXY",
+      "entfernung_km": 5.4,
+      "hoehe_m": 11887,
+      "geschwindigkeit_kmh": 895,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "KLC67N",
+      "typ": "E295",
+      "hex": "4864ee",
+      "registrierung": "PH-NXO",
+      "entfernung_km": 13.9,
+      "hoehe_m": 3833,
+      "geschwindigkeit_kmh": 649,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
