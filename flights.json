@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-07T11:25:23.542070+00:00",
-  "flugzeuge": [
-    {
-      "flug": "SEH8BR",
-      "typ": "A20N",
-      "hex": "46d0a3",
-      "registrierung": "SX-TEC",
-      "entfernung_km": 19.4,
-      "hoehe_m": 11582,
-      "geschwindigkeit_kmh": 729,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-07T12:28:39.894518+00:00",
+  "flugzeuge": []
 }
