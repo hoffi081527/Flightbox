@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-07T09:02:06.718997+00:00",
+  "aktualisiert": "2026-12-07T10:17:42.846076+00:00",
   "flugzeuge": [
     {
-      "flug": "DLH8K",
-      "typ": "A320",
-      "hex": "3c6634",
-      "registrierung": "D-AIQT",
-      "entfernung_km": 17.8,
-      "hoehe_m": 5692,
-      "geschwindigkeit_kmh": 623,
+      "flug": "SAS841",
+      "typ": "A20N",
+      "hex": "4ac9e4",
+      "registrierung": "SE-ROD",
+      "entfernung_km": 6.8,
+      "hoehe_m": 8527,
+      "geschwindigkeit_kmh": 854,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
