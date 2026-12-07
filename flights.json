@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-07T10:17:42.846076+00:00",
+  "aktualisiert": "2026-12-07T11:25:23.542070+00:00",
   "flugzeuge": [
     {
-      "flug": "SAS841",
+      "flug": "SEH8BR",
       "typ": "A20N",
-      "hex": "4ac9e4",
-      "registrierung": "SE-ROD",
-      "entfernung_km": 6.8,
-      "hoehe_m": 8527,
-      "geschwindigkeit_kmh": 854,
+      "hex": "46d0a3",
+      "registrierung": "SX-TEC",
+      "entfernung_km": 19.4,
+      "hoehe_m": 11582,
+      "geschwindigkeit_kmh": 729,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
