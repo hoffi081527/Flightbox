@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-07T16:45:20.178142+00:00",
-  "flugzeuge": [
-    {
-      "flug": "LEJ888",
-      "typ": "C25A",
-      "hex": "3e5671",
-      "registrierung": "D-IXXX",
-      "entfernung_km": 11.4,
-      "hoehe_m": 8580,
-      "geschwindigkeit_kmh": 772,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-07T17:43:54.370148+00:00",
+  "flugzeuge": []
 }
