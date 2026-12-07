@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-07T03:47:45.690882+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DHK4904",
-      "typ": "B763",
-      "hex": "407ea0",
-      "registrierung": "G-DHLP",
-      "entfernung_km": 19.6,
-      "hoehe_m": 9152,
-      "geschwindigkeit_kmh": 972,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-07T04:55:48.560258+00:00",
+  "flugzeuge": []
 }
