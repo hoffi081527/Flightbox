@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-06T23:43:54.397907+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-07T00:28:39.741403+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EZY58JU",
+      "typ": "A21N",
+      "hex": "407837",
+      "registrierung": "G-UZMG",
+      "entfernung_km": 10.5,
+      "hoehe_m": 10973,
+      "geschwindigkeit_kmh": 752,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
