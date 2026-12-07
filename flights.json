@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-07T18:42:58.811258+00:00",
-  "flugzeuge": [
-    {
-      "flug": "BEL1BT",
-      "typ": "A319",
-      "hex": "44ce75",
-      "registrierung": "OO-SSU",
-      "entfernung_km": 9.5,
-      "hoehe_m": 10363,
-      "geschwindigkeit_kmh": 722,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-07T20:11:39.445869+00:00",
+  "flugzeuge": []
 }
