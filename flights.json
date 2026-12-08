@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-08T03:17:03.141546+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-08T04:26:26.762470+00:00",
+  "flugzeuge": [
+    {
+      "flug": "GFA019",
+      "typ": "A21N",
+      "hex": "8940c9",
+      "registrierung": "A9C-NG",
+      "entfernung_km": 9.0,
+      "hoehe_m": 10973,
+      "geschwindigkeit_kmh": 732,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
