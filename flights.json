@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-08T04:26:26.762470+00:00",
+  "aktualisiert": "2026-12-08T05:29:47.971398+00:00",
   "flugzeuge": [
     {
-      "flug": "GFA019",
-      "typ": "A21N",
-      "hex": "8940c9",
-      "registrierung": "A9C-NG",
-      "entfernung_km": 9.0,
-      "hoehe_m": 10973,
-      "geschwindigkeit_kmh": 732,
+      "flug": "VCJ50M",
+      "typ": "C56X",
+      "hex": "4d21b5",
+      "registrierung": "9H-GKM",
+      "entfernung_km": 18.6,
+      "hoehe_m": 6424,
+      "geschwindigkeit_kmh": 702,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
