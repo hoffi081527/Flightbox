@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-08T18:40:35.707669+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-08T19:44:47.510237+00:00",
+  "flugzeuge": [
+    {
+      "flug": "SWR1C",
+      "typ": "E195",
+      "hex": "4b19ef",
+      "registrierung": "HB-JVJ",
+      "entfernung_km": 7.2,
+      "hoehe_m": 9449,
+      "geschwindigkeit_kmh": 851,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
