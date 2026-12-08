@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-08T21:26:29.735803+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-08T22:24:29.192267+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EZY35EW",
+      "typ": "A20N",
+      "hex": "408052",
+      "registrierung": "G-UZLV",
+      "entfernung_km": 13.5,
+      "hoehe_m": 11575,
+      "geschwindigkeit_kmh": 711,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
