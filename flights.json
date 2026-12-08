@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-08T20:33:47.069326+00:00",
-  "flugzeuge": [
-    {
-      "flug": "LZB408",
-      "typ": "BCS1",
-      "hex": "452164",
-      "registrierung": "LZ-VIE",
-      "entfernung_km": 15.1,
-      "hoehe_m": 11887,
-      "geschwindigkeit_kmh": 881,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-08T21:26:29.735803+00:00",
+  "flugzeuge": []
 }
