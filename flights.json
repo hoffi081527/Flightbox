@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-08T02:16:01.871866+00:00",
-  "flugzeuge": [
-    {
-      "flug": "BCS196",
-      "typ": "A306",
-      "hex": "3c1baf",
-      "registrierung": "D-AZMO",
-      "entfernung_km": 14.9,
-      "hoehe_m": 10058,
-      "geschwindigkeit_kmh": 857,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-08T03:17:03.141546+00:00",
+  "flugzeuge": []
 }
