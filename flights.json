@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-08T14:57:31.233092+00:00",
-  "flugzeuge": [
-    {
-      "flug": "RYR4451",
-      "typ": "B38M",
-      "hex": "4cadf8",
-      "registrierung": "EI-IHN",
-      "entfernung_km": 15.5,
-      "hoehe_m": 8915,
-      "geschwindigkeit_kmh": 732,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-08T15:54:46.502977+00:00",
+  "flugzeuge": []
 }
