@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-08T16:56:03.953393+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-08T17:48:51.439964+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EWG7UZ",
+      "typ": "A319",
+      "hex": "3c5ee2",
+      "registrierung": "D-AGWB",
+      "entfernung_km": 10.0,
+      "hoehe_m": 8839,
+      "geschwindigkeit_kmh": 875,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
