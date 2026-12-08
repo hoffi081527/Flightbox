@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-08T19:44:47.510237+00:00",
+  "aktualisiert": "2026-12-08T20:33:47.069326+00:00",
   "flugzeuge": [
     {
-      "flug": "SWR1C",
-      "typ": "E195",
-      "hex": "4b19ef",
-      "registrierung": "HB-JVJ",
-      "entfernung_km": 7.2,
-      "hoehe_m": 9449,
-      "geschwindigkeit_kmh": 851,
+      "flug": "LZB408",
+      "typ": "BCS1",
+      "hex": "452164",
+      "registrierung": "LZ-VIE",
+      "entfernung_km": 15.1,
+      "hoehe_m": 11887,
+      "geschwindigkeit_kmh": 881,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
