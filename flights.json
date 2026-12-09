@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-09T11:06:31.157145+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-09T12:40:56.979872+00:00",
+  "flugzeuge": [
+    {
+      "flug": "KLM1598",
+      "typ": "A21N",
+      "hex": "4869c3",
+      "registrierung": "PH-AXT",
+      "entfernung_km": 4.0,
+      "hoehe_m": 11575,
+      "geschwindigkeit_kmh": 669,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "V8OAS",
+      "typ": "B788",
+      "hex": "8953e3",
+      "registrierung": "V8-OAS",
+      "entfernung_km": 17.4,
+      "hoehe_m": 12184,
+      "geschwindigkeit_kmh": 772,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
