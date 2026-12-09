@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-09T09:20:02.112740+00:00",
-  "flugzeuge": [
-    {
-      "flug": "VM204",
-      "typ": "B350",
-      "hex": "ae4a7a",
-      "registrierung": "168204",
-      "entfernung_km": 19.3,
-      "hoehe_m": 5852,
-      "geschwindigkeit_kmh": 324,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-09T11:06:31.157145+00:00",
+  "flugzeuge": []
 }
