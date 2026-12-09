@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-09T16:09:41.395398+00:00",
+  "aktualisiert": "2026-12-09T17:38:12.760833+00:00",
   "flugzeuge": [
     {
-      "flug": "SWR26W",
-      "typ": "BCS3",
-      "hex": "502d44",
-      "registrierung": "YL-ABC",
-      "entfernung_km": 9.3,
-      "hoehe_m": 9944,
-      "geschwindigkeit_kmh": 930,
+      "flug": "LGL9737",
+      "typ": "DH8D",
+      "hex": "4d00d8",
+      "registrierung": "LX-LQD",
+      "entfernung_km": 6.7,
+      "hoehe_m": 7010,
+      "geschwindigkeit_kmh": 639,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
