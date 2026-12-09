@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-09T14:30:20.159447+00:00",
+  "aktualisiert": "2026-12-09T16:09:41.395398+00:00",
   "flugzeuge": [
     {
-      "flug": "DLH1HH",
-      "typ": "E195",
-      "hex": "300a7b",
-      "registrierung": "I-ENJA",
-      "entfernung_km": 7.1,
-      "hoehe_m": 5974,
-      "geschwindigkeit_kmh": 682,
+      "flug": "SWR26W",
+      "typ": "BCS3",
+      "hex": "502d44",
+      "registrierung": "YL-ABC",
+      "entfernung_km": 9.3,
+      "hoehe_m": 9944,
+      "geschwindigkeit_kmh": 930,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
