@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-09T18:41:41.835520+00:00",
-  "flugzeuge": [
-    {
-      "flug": "SCR239",
-      "typ": "C56X",
-      "hex": "3ce3b3",
-      "registrierung": "D-CNNN",
-      "entfernung_km": 6.1,
-      "hoehe_m": 2263,
-      "geschwindigkeit_kmh": 439,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-09T19:50:41.815984+00:00",
+  "flugzeuge": []
 }
