@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-09T17:38:12.760833+00:00",
+  "aktualisiert": "2026-12-09T18:41:41.835520+00:00",
   "flugzeuge": [
     {
-      "flug": "LGL9737",
-      "typ": "DH8D",
-      "hex": "4d00d8",
-      "registrierung": "LX-LQD",
-      "entfernung_km": 6.7,
-      "hoehe_m": 7010,
-      "geschwindigkeit_kmh": 639,
+      "flug": "SCR239",
+      "typ": "C56X",
+      "hex": "3ce3b3",
+      "registrierung": "D-CNNN",
+      "entfernung_km": 6.1,
+      "hoehe_m": 2263,
+      "geschwindigkeit_kmh": 439,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
