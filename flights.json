@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-09T00:23:18.358272+00:00",
-  "flugzeuge": [
-    {
-      "flug": "TUI8925",
-      "typ": "B738",
-      "hex": "3c49b1",
-      "registrierung": "D-ABMQ",
-      "entfernung_km": 14.3,
-      "hoehe_m": 12192,
-      "geschwindigkeit_kmh": 724,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-09T01:48:18.153426+00:00",
+  "flugzeuge": []
 }
