@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-09T20:54:35.338739+00:00",
-  "flugzeuge": [
-    {
-      "flug": "ABR425",
-      "typ": "B738",
-      "hex": "4cac63",
-      "registrierung": "EI-AZB",
-      "entfernung_km": 18.3,
-      "hoehe_m": 10973,
-      "geschwindigkeit_kmh": 605,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-09T21:54:10.674499+00:00",
+  "flugzeuge": []
 }
