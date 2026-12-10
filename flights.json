@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-10T20:57:56.632357+00:00",
-  "flugzeuge": [
-    {
-      "flug": "ANE88SC",
-      "typ": "CRJX",
-      "hex": "345583",
-      "registrierung": "EC-MSB",
-      "entfernung_km": 8.2,
-      "hoehe_m": 5700,
-      "geschwindigkeit_kmh": 747,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-10T22:09:58.627454+00:00",
+  "flugzeuge": []
 }
