@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-10T13:34:49.538119+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-10T15:23:19.557062+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EZY63YD",
+      "typ": "Unbekannt",
+      "hex": "407e5e",
+      "registrierung": "",
+      "entfernung_km": 6.6,
+      "hoehe_m": 11575,
+      "geschwindigkeit_kmh": 690,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "EJU16YH",
+      "typ": "A20N",
+      "hex": "4400b2",
+      "registrierung": "OE-LST",
+      "entfernung_km": 20.0,
+      "hoehe_m": 11262,
+      "geschwindigkeit_kmh": 931,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
