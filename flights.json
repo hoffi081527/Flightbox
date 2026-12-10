@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-10T10:18:41.964103+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DLH05E",
-      "typ": "A20N",
-      "hex": "3c65c7",
-      "registrierung": "D-AING",
-      "entfernung_km": 19.6,
-      "hoehe_m": 5403,
-      "geschwindigkeit_kmh": 676,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-10T11:59:12.264519+00:00",
+  "flugzeuge": []
 }
