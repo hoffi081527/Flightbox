@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-11T05:31:59.122748+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-11T07:11:42.370897+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EWG9C",
+      "typ": "A319",
+      "hex": "3c5eed",
+      "registrierung": "D-AGWM",
+      "entfernung_km": 18.4,
+      "hoehe_m": 8222,
+      "geschwindigkeit_kmh": 878,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "DLH01E",
+      "typ": "A320",
+      "hex": "3c6754",
+      "registrierung": "D-AIZT",
+      "entfernung_km": 19.8,
+      "hoehe_m": 6218,
+      "geschwindigkeit_kmh": 596,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
