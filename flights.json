@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-11T22:46:09.599968+00:00",
-  "flugzeuge": [
-    {
-      "flug": "EZY52QU",
-      "typ": "A320",
-      "hex": "40690c",
-      "registrierung": "G-EZWK",
-      "entfernung_km": 18.4,
-      "hoehe_m": 10965,
-      "geschwindigkeit_kmh": 675,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-11T23:46:45.783087+00:00",
+  "flugzeuge": []
 }
