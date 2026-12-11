@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-11T21:45:58.712679+00:00",
+  "aktualisiert": "2026-12-11T22:46:09.599968+00:00",
   "flugzeuge": [
     {
-      "flug": "PBW12",
-      "typ": "EC45",
-      "hex": "3dd795",
-      "registrierung": "D-HBWV",
-      "entfernung_km": 19.8,
-      "hoehe_m": 610,
-      "geschwindigkeit_kmh": 137,
+      "flug": "EZY52QU",
+      "typ": "A320",
+      "hex": "40690c",
+      "registrierung": "G-EZWK",
+      "entfernung_km": 18.4,
+      "hoehe_m": 10965,
+      "geschwindigkeit_kmh": 675,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
