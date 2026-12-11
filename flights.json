@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-11T19:25:36.994160+00:00",
+  "aktualisiert": "2026-12-11T20:43:24.375106+00:00",
   "flugzeuge": [
     {
-      "flug": "EJU49EL",
-      "typ": "A319",
-      "hex": "440065",
-      "registrierung": "OE-LQZ",
-      "entfernung_km": 7.3,
-      "hoehe_m": 11590,
-      "geschwindigkeit_kmh": 604,
+      "flug": "BAW661",
+      "typ": "Unbekannt",
+      "hex": "40838c",
+      "registrierung": "",
+      "entfernung_km": 4.8,
+      "hoehe_m": 11567,
+      "geschwindigkeit_kmh": 638,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
