@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-11T20:43:24.375106+00:00",
+  "aktualisiert": "2026-12-11T21:45:58.712679+00:00",
   "flugzeuge": [
     {
-      "flug": "BAW661",
-      "typ": "Unbekannt",
-      "hex": "40838c",
-      "registrierung": "",
-      "entfernung_km": 4.8,
-      "hoehe_m": 11567,
-      "geschwindigkeit_kmh": 638,
+      "flug": "PBW12",
+      "typ": "EC45",
+      "hex": "3dd795",
+      "registrierung": "D-HBWV",
+      "entfernung_km": 19.8,
+      "hoehe_m": 610,
+      "geschwindigkeit_kmh": 137,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
