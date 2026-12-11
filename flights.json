@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-11T13:37:26.797589+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DEDTY",
-      "typ": "C172",
-      "hex": "3d0e9a",
-      "registrierung": "D-EDTY",
-      "entfernung_km": 18.2,
-      "hoehe_m": 991,
-      "geschwindigkeit_kmh": 170,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-11T15:13:19.337920+00:00",
+  "flugzeuge": []
 }
