@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-12T06:48:17.051671+00:00",
+  "aktualisiert": "2026-12-12T08:33:07.318568+00:00",
   "flugzeuge": [
     {
-      "flug": "RYR18BX",
-      "typ": "B38M",
-      "hex": "4cae6c",
-      "registrierung": "EI-IJY",
-      "entfernung_km": 12.7,
-      "hoehe_m": 10668,
-      "geschwindigkeit_kmh": 1000,
+      "flug": "DLH8K",
+      "typ": "A320",
+      "hex": "3c674a",
+      "registrierung": "D-AIZJ",
+      "entfernung_km": 15.6,
+      "hoehe_m": 6515,
+      "geschwindigkeit_kmh": 593,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
