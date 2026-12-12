@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-12T05:24:05.206592+00:00",
+  "aktualisiert": "2026-12-12T06:48:17.051671+00:00",
   "flugzeuge": [
     {
-      "flug": "HVN19",
-      "typ": "A359",
-      "hex": "888123",
-      "registrierung": "VN-A890",
-      "entfernung_km": 12.2,
-      "hoehe_m": 12192,
-      "geschwindigkeit_kmh": 789,
+      "flug": "RYR18BX",
+      "typ": "B38M",
+      "hex": "4cae6c",
+      "registrierung": "EI-IJY",
+      "entfernung_km": 12.7,
+      "hoehe_m": 10668,
+      "geschwindigkeit_kmh": 1000,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
