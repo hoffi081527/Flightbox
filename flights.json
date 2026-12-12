@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-12T09:55:03.359452+00:00",
+  "aktualisiert": "2026-12-12T10:51:28.212785+00:00",
   "flugzeuge": [
     {
-      "flug": "KLM39J",
-      "typ": "E295",
-      "hex": "486484",
-      "registrierung": "PH-NXG",
-      "entfernung_km": 4.3,
-      "hoehe_m": 11887,
-      "geschwindigkeit_kmh": 974,
+      "flug": "DESAC",
+      "typ": "C172",
+      "hex": "3d3432",
+      "registrierung": "D-ESAC",
+      "entfernung_km": 12.4,
+      "hoehe_m": 1219,
+      "geschwindigkeit_kmh": 213,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
