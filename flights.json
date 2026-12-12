@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-12T11:52:15.091367+00:00",
+  "aktualisiert": "2026-12-12T12:45:24.777583+00:00",
   "flugzeuge": [
     {
-      "flug": "DLH9C",
-      "typ": "A319",
-      "hex": "3c6448",
-      "registrierung": "D-AIBH",
-      "entfernung_km": 16.8,
-      "hoehe_m": 6012,
-      "geschwindigkeit_kmh": 722,
+      "flug": "WUK495",
+      "typ": "A21N",
+      "hex": "40804e",
+      "registrierung": "G-WUNC",
+      "entfernung_km": 14.0,
+      "hoehe_m": 10965,
+      "geschwindigkeit_kmh": 686,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
