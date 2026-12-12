@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-12T12:45:24.777583+00:00",
-  "flugzeuge": [
-    {
-      "flug": "WUK495",
-      "typ": "A21N",
-      "hex": "40804e",
-      "registrierung": "G-WUNC",
-      "entfernung_km": 14.0,
-      "hoehe_m": 10965,
-      "geschwindigkeit_kmh": 686,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-12T14:06:24.703679+00:00",
+  "flugzeuge": []
 }
