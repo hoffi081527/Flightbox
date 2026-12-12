@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-12T10:51:28.212785+00:00",
+  "aktualisiert": "2026-12-12T11:52:15.091367+00:00",
   "flugzeuge": [
     {
-      "flug": "DESAC",
-      "typ": "C172",
-      "hex": "3d3432",
-      "registrierung": "D-ESAC",
-      "entfernung_km": 12.4,
-      "hoehe_m": 1219,
-      "geschwindigkeit_kmh": 213,
+      "flug": "DLH9C",
+      "typ": "A319",
+      "hex": "3c6448",
+      "registrierung": "D-AIBH",
+      "entfernung_km": 16.8,
+      "hoehe_m": 6012,
+      "geschwindigkeit_kmh": 722,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
