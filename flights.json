@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-12T19:29:18.369554+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-12T20:41:08.327215+00:00",
+  "flugzeuge": [
+    {
+      "flug": "QTR20C",
+      "typ": "B77L",
+      "hex": "06a3b7",
+      "registrierung": "A7-BTD",
+      "entfernung_km": 18.7,
+      "hoehe_m": 10973,
+      "geschwindigkeit_kmh": 967,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
