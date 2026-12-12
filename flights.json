@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-12T04:02:28.099861+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-12T05:24:05.206592+00:00",
+  "flugzeuge": [
+    {
+      "flug": "HVN19",
+      "typ": "A359",
+      "hex": "888123",
+      "registrierung": "VN-A890",
+      "entfernung_km": 12.2,
+      "hoehe_m": 12192,
+      "geschwindigkeit_kmh": 789,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
