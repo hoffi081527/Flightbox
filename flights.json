@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-12T08:33:07.318568+00:00",
+  "aktualisiert": "2026-12-12T09:55:03.359452+00:00",
   "flugzeuge": [
     {
-      "flug": "DLH8K",
-      "typ": "A320",
-      "hex": "3c674a",
-      "registrierung": "D-AIZJ",
-      "entfernung_km": 15.6,
-      "hoehe_m": 6515,
-      "geschwindigkeit_kmh": 593,
+      "flug": "KLM39J",
+      "typ": "E295",
+      "hex": "486484",
+      "registrierung": "PH-NXG",
+      "entfernung_km": 4.3,
+      "hoehe_m": 11887,
+      "geschwindigkeit_kmh": 974,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
