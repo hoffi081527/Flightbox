@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-13T16:44:58.030531+00:00",
+  "aktualisiert": "2026-12-13T17:42:38.338282+00:00",
   "flugzeuge": [
     {
-      "flug": "RYR8WT",
-      "typ": "B38M",
-      "hex": "4ca9aa",
-      "registrierung": "EI-HAY",
-      "entfernung_km": 13.0,
-      "hoehe_m": 7315,
-      "geschwindigkeit_kmh": 674,
+      "flug": "WUK619",
+      "typ": "A21N",
+      "hex": "407b8b",
+      "registrierung": "G-WUKP",
+      "entfernung_km": 16.4,
+      "hoehe_m": 9144,
+      "geschwindigkeit_kmh": 718,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
