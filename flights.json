@@ -1,4 +1,80 @@
 {
-  "aktualisiert": "2026-12-13T08:13:01.386334+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-13T09:54:15.670282+00:00",
+  "flugzeuge": [
+    {
+      "flug": "ETD8NY",
+      "typ": "A35K",
+      "hex": "8966d3",
+      "registrierung": "A6-XWJ",
+      "entfernung_km": 8.7,
+      "hoehe_m": 11278,
+      "geschwindigkeit_kmh": 987,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "SXS9NB",
+      "typ": "B38M",
+      "hex": "4bcdaa",
+      "registrierung": "TC-SMJ",
+      "entfernung_km": 10.4,
+      "hoehe_m": 12192,
+      "geschwindigkeit_kmh": 736,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "QTR34H",
+      "typ": "A388",
+      "hex": "06a147",
+      "registrierung": "A7-APF",
+      "entfernung_km": 14.2,
+      "hoehe_m": 11278,
+      "geschwindigkeit_kmh": 974,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "SAS658",
+      "typ": "CRJ9",
+      "hex": "4cacbd",
+      "registrierung": "EI-GEH",
+      "entfernung_km": 16.8,
+      "hoehe_m": 4641,
+      "geschwindigkeit_kmh": 638,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "SWR5PT",
+      "typ": "BCS3",
+      "hex": "4b1801",
+      "registrierung": "HB-JCJ",
+      "entfernung_km": 18.2,
+      "hoehe_m": 8397,
+      "geschwindigkeit_kmh": 781,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
