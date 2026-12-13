@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-13T06:14:07.573711+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DLH29A",
-      "typ": "A321",
-      "hex": "3c6482",
-      "registrierung": "D-AIDB",
-      "entfernung_km": 18.5,
-      "hoehe_m": 5639,
-      "geschwindigkeit_kmh": 637,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-13T08:13:01.386334+00:00",
+  "flugzeuge": []
 }
