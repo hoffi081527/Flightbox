@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-13T15:43:56.843002+00:00",
+  "aktualisiert": "2026-12-13T16:44:58.030531+00:00",
   "flugzeuge": [
     {
-      "flug": "CHX43",
-      "typ": "EC45",
-      "hex": "3ddc78",
-      "registrierung": "D-HDSY",
-      "entfernung_km": 12.6,
-      "hoehe_m": 305,
-      "geschwindigkeit_kmh": 188,
+      "flug": "RYR8WT",
+      "typ": "B38M",
+      "hex": "4ca9aa",
+      "registrierung": "EI-HAY",
+      "entfernung_km": 13.0,
+      "hoehe_m": 7315,
+      "geschwindigkeit_kmh": 674,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
