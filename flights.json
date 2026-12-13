@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-13T12:04:34.598461+00:00",
-  "flugzeuge": [
-    {
-      "flug": "SVA915",
-      "typ": "A333",
-      "hex": "4ca34e",
-      "registrierung": "EI-LKE",
-      "entfernung_km": 3.0,
-      "hoehe_m": 11582,
-      "geschwindigkeit_kmh": 765,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-13T13:21:17.100703+00:00",
+  "flugzeuge": []
 }
