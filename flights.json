@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-13T14:39:54.845821+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-13T15:43:56.843002+00:00",
+  "flugzeuge": [
+    {
+      "flug": "CHX43",
+      "typ": "EC45",
+      "hex": "3ddc78",
+      "registrierung": "D-HDSY",
+      "entfernung_km": 12.6,
+      "hoehe_m": 305,
+      "geschwindigkeit_kmh": 188,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
