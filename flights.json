@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-13T18:36:43.901702+00:00",
-  "flugzeuge": [
-    {
-      "flug": "THY3ZL",
-      "typ": "A332",
-      "hex": "4ba9c5",
-      "registrierung": "TC-JNE",
-      "entfernung_km": 16.8,
-      "hoehe_m": 12215,
-      "geschwindigkeit_kmh": 962,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-13T19:52:40.195373+00:00",
+  "flugzeuge": []
 }
