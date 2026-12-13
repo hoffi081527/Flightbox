@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-13T20:41:23.254656+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-13T22:43:47.916610+00:00",
+  "flugzeuge": [
+    {
+      "flug": "GFA006",
+      "typ": "B789",
+      "hex": "894098",
+      "registrierung": "A9C-FG",
+      "entfernung_km": 13.9,
+      "hoehe_m": 11270,
+      "geschwindigkeit_kmh": 964,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
