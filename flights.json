@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-14T21:23:14.809347+00:00",
-  "flugzeuge": [
-    {
-      "flug": "KLC67N",
-      "typ": "E295",
-      "hex": "486804",
-      "registrierung": "PH-NXW",
-      "entfernung_km": 16.3,
-      "hoehe_m": 2530,
-      "geschwindigkeit_kmh": 569,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-14T22:39:15.944057+00:00",
+  "flugzeuge": []
 }
