@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-14T04:17:22.211155+00:00",
+  "aktualisiert": "2026-12-14T06:12:43.127436+00:00",
   "flugzeuge": [
     {
-      "flug": "AFR209",
-      "typ": "A359",
-      "hex": "39cf06",
-      "registrierung": "F-HTYG",
-      "entfernung_km": 8.4,
-      "hoehe_m": 13106,
-      "geschwindigkeit_kmh": 828,
+      "flug": "DLH5EE",
+      "typ": "E195",
+      "hex": "300394",
+      "registrierung": "I-ADJL",
+      "entfernung_km": 10.5,
+      "hoehe_m": 6012,
+      "geschwindigkeit_kmh": 591,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
