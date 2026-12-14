@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-14T12:19:38.833264+00:00",
-  "flugzeuge": [
-    {
-      "flug": "CHX41",
-      "typ": "EC45",
-      "hex": "3e0fe4",
-      "registrierung": "D-HXFG",
-      "entfernung_km": 18.6,
-      "hoehe_m": 366,
-      "geschwindigkeit_kmh": 218,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-14T14:19:22.050483+00:00",
+  "flugzeuge": []
 }
