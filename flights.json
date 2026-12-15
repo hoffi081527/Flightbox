@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-15T19:58:14.262426+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-15T20:59:08.548942+00:00",
+  "flugzeuge": [
+    {
+      "flug": "KLM65X",
+      "typ": "B738",
+      "hex": "484559",
+      "registrierung": "PH-BGB",
+      "entfernung_km": 10.5,
+      "hoehe_m": 11887,
+      "geschwindigkeit_kmh": 843,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
