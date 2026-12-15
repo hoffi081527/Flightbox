@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-15T17:16:21.035595+00:00",
-  "flugzeuge": [
-    {
-      "flug": "KLC87E",
-      "typ": "E295",
-      "hex": "4864ed",
-      "registrierung": "PH-NXS",
-      "entfernung_km": 19.4,
-      "hoehe_m": 3970,
-      "geschwindigkeit_kmh": 656,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-15T18:34:53.824545+00:00",
+  "flugzeuge": []
 }
