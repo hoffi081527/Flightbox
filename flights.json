@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-15T07:21:13.761568+00:00",
+  "aktualisiert": "2026-12-15T09:27:38.924825+00:00",
   "flugzeuge": [
     {
-      "flug": "BEL8TY",
-      "typ": "A20N",
-      "hex": "44cc45",
-      "registrierung": "OO-SBE",
-      "entfernung_km": 5.9,
-      "hoehe_m": 11582,
-      "geschwindigkeit_kmh": 765,
+      "flug": "RYR52CQ",
+      "typ": "B38M",
+      "hex": "4cadba",
+      "registrierung": "EI-IGH",
+      "entfernung_km": 7.6,
+      "hoehe_m": 11278,
+      "geschwindigkeit_kmh": 895,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
