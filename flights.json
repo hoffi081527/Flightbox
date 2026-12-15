@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-15T11:05:06.980062+00:00",
-  "flugzeuge": [
-    {
-      "flug": "EWG49A",
-      "typ": "A20N",
-      "hex": "3c55c8",
-      "registrierung": "D-AENH",
-      "entfernung_km": 10.2,
-      "hoehe_m": 3193,
-      "geschwindigkeit_kmh": 608,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-15T12:32:58.227444+00:00",
+  "flugzeuge": []
 }
