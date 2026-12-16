@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-16T13:09:25.991134+00:00",
+  "aktualisiert": "2026-12-16T13:59:59.086113+00:00",
   "flugzeuge": [
     {
-      "flug": "DHDAL",
-      "typ": "R44",
-      "hex": "3dda97",
-      "registrierung": "D-HDAL",
-      "entfernung_km": 16.5,
-      "hoehe_m": 274,
-      "geschwindigkeit_kmh": 193,
+      "flug": "QTR8235",
+      "typ": "B77L",
+      "hex": "06a30b",
+      "registrierung": "A7-BFX",
+      "entfernung_km": 17.5,
+      "hoehe_m": 10363,
+      "geschwindigkeit_kmh": 849,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
