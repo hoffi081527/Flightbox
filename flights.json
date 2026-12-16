@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-16T19:04:33.577999+00:00",
-  "flugzeuge": [
-    {
-      "flug": "OCN613",
-      "typ": "A320",
-      "hex": "3c66e9",
-      "registrierung": "D-AIWI",
-      "entfernung_km": 16.7,
-      "hoehe_m": 5555,
-      "geschwindigkeit_kmh": 769,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-16T19:39:46.011876+00:00",
+  "flugzeuge": []
 }
