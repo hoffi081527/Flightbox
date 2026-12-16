@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-16T14:45:45.112267+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DEBKC",
-      "typ": "C172",
-      "hex": "3d0852",
-      "registrierung": "D-EBKC",
-      "entfernung_km": 19.9,
-      "hoehe_m": 1097,
-      "geschwindigkeit_kmh": 185,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-16T15:25:36.566504+00:00",
+  "flugzeuge": []
 }
