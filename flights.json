@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-16T15:25:36.566504+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-16T16:03:41.186371+00:00",
+  "flugzeuge": [
+    {
+      "flug": "QTR91T",
+      "typ": "B77L",
+      "hex": "06a1ea",
+      "registrierung": "A7-BFM",
+      "entfernung_km": 4.6,
+      "hoehe_m": 10973,
+      "geschwindigkeit_kmh": 827,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
