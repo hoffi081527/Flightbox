@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-16T08:19:14.141406+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-16T09:16:51.336627+00:00",
+  "flugzeuge": [
+    {
+      "flug": "SXS063",
+      "typ": "B738",
+      "hex": "4bcdd4",
+      "registrierung": "TC-SNT",
+      "entfernung_km": 8.5,
+      "hoehe_m": 12192,
+      "geschwindigkeit_kmh": 764,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
