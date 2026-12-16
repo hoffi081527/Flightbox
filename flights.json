@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-12-16T10:06:42.795370+00:00",
-  "flugzeuge": [
-    {
-      "flug": "PAV602",
-      "typ": "C25B",
-      "hex": "3cf571",
-      "registrierung": "D-CUGF",
-      "entfernung_km": 15.5,
-      "hoehe_m": 12497,
-      "geschwindigkeit_kmh": 776,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "DLH05E",
-      "typ": "A320",
-      "hex": "3c6749",
-      "registrierung": "D-AIZI",
-      "entfernung_km": 18.2,
-      "hoehe_m": 5159,
-      "geschwindigkeit_kmh": 677,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-16T10:53:15.673835+00:00",
+  "flugzeuge": []
 }
