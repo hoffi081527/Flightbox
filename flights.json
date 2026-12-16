@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-16T13:59:59.086113+00:00",
+  "aktualisiert": "2026-12-16T14:45:45.112267+00:00",
   "flugzeuge": [
     {
-      "flug": "QTR8235",
-      "typ": "B77L",
-      "hex": "06a30b",
-      "registrierung": "A7-BFX",
-      "entfernung_km": 17.5,
-      "hoehe_m": 10363,
-      "geschwindigkeit_kmh": 849,
+      "flug": "DEBKC",
+      "typ": "C172",
+      "hex": "3d0852",
+      "registrierung": "D-EBKC",
+      "entfernung_km": 19.9,
+      "hoehe_m": 1097,
+      "geschwindigkeit_kmh": 185,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
