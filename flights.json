@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-16T10:53:15.673835+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-16T11:31:15.518149+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DEZOF",
+      "typ": "P28A",
+      "hex": "3d481d",
+      "registrierung": "D-EZOF",
+      "entfernung_km": 15.7,
+      "hoehe_m": 686,
+      "geschwindigkeit_kmh": 172,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "CHX41",
+      "typ": "EC45",
+      "hex": "3e0fe4",
+      "registrierung": "D-HXFG",
+      "entfernung_km": 15.7,
+      "hoehe_m": 297,
+      "geschwindigkeit_kmh": 165,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
