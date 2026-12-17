@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-17T07:30:34.651420+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DLH282",
-      "typ": "A319",
-      "hex": "3c6595",
-      "registrierung": "D-AILU",
-      "entfernung_km": 16.3,
-      "hoehe_m": 8992,
-      "geschwindigkeit_kmh": 798,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-17T08:22:38.586086+00:00",
+  "flugzeuge": []
 }
