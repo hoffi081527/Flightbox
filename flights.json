@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-17T18:21:38.649185+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-17T19:09:53.431443+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DLA9KJ",
+      "typ": "E190",
+      "hex": "3009b7",
+      "registrierung": "I-JENI",
+      "entfernung_km": 18.0,
+      "hoehe_m": 6568,
+      "geschwindigkeit_kmh": 764,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
