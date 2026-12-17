@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-17T19:45:05.520679+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-17T20:16:57.641829+00:00",
+  "flugzeuge": [
+    {
+      "flug": "FIN663",
+      "typ": "E190",
+      "hex": "461e1b",
+      "registrierung": "OH-LKL",
+      "entfernung_km": 6.1,
+      "hoehe_m": 8748,
+      "geschwindigkeit_kmh": 758,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
