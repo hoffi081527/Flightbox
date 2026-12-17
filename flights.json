@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-17T13:19:17.283053+00:00",
+  "aktualisiert": "2026-12-17T14:11:55.671486+00:00",
   "flugzeuge": [
     {
-      "flug": "UAE9385",
-      "typ": "Unbekannt",
-      "hex": "8966f4",
-      "registrierung": "",
-      "entfernung_km": 11.6,
-      "hoehe_m": 10973,
-      "geschwindigkeit_kmh": 918,
+      "flug": "DEMCF",
+      "typ": "C172",
+      "hex": "3d2491",
+      "registrierung": "D-EMCF",
+      "entfernung_km": 17.0,
+      "hoehe_m": 823,
+      "geschwindigkeit_kmh": 206,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
