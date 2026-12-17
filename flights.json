@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-12-17T15:29:08.813627+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DEFYQ",
-      "typ": "C172",
-      "hex": "3d145c",
-      "registrierung": "D-EFYQ",
-      "entfernung_km": 13.7,
-      "hoehe_m": 1158,
-      "geschwindigkeit_kmh": 200,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "DBPMI",
-      "typ": "CL35",
-      "hex": "3c2141",
-      "registrierung": "D-BPMI",
-      "entfernung_km": 18.8,
-      "hoehe_m": 8984,
-      "geschwindigkeit_kmh": 840,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-17T16:08:36.211648+00:00",
+  "flugzeuge": []
 }
