@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-12-17T17:53:40.975816+00:00",
-  "flugzeuge": [
-    {
-      "flug": "WUK619",
-      "typ": "A21N",
-      "hex": "407fc2",
-      "registrierung": "G-WUKV",
-      "entfernung_km": 11.5,
-      "hoehe_m": 10356,
-      "geschwindigkeit_kmh": 823,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "DETRI",
-      "typ": "E300",
-      "hex": "3d3896",
-      "registrierung": "D-ETRI",
-      "entfernung_km": 19.6,
-      "hoehe_m": 2438,
-      "geschwindigkeit_kmh": 205,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-17T18:21:38.649185+00:00",
+  "flugzeuge": []
 }
