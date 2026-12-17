@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-17T16:47:35.719322+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-17T17:20:01.611472+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DESAE",
+      "typ": "C172",
+      "hex": "3d3434",
+      "registrierung": "D-ESAE",
+      "entfernung_km": 10.0,
+      "hoehe_m": 1234,
+      "geschwindigkeit_kmh": 197,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
