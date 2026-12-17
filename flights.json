@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-17T12:18:03.489816+00:00",
+  "aktualisiert": "2026-12-17T13:19:17.283053+00:00",
   "flugzeuge": [
     {
-      "flug": "DEKAZ",
-      "typ": "P28A",
-      "hex": "3d1f29",
-      "registrierung": "D-EKAZ",
-      "entfernung_km": 19.7,
-      "hoehe_m": 1951,
-      "geschwindigkeit_kmh": 177,
+      "flug": "UAE9385",
+      "typ": "Unbekannt",
+      "hex": "8966f4",
+      "registrierung": "",
+      "entfernung_km": 11.6,
+      "hoehe_m": 10973,
+      "geschwindigkeit_kmh": 918,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
