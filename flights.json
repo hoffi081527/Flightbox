@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-17T11:09:32.464675+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-17T11:44:29.664695+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DKCAB",
+      "typ": "SF25",
+      "hex": "3e6139",
+      "registrierung": "D-KCAB",
+      "entfernung_km": 15.5,
+      "hoehe_m": 960,
+      "geschwindigkeit_kmh": 133,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
