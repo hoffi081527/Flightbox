@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-17T14:11:55.671486+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DEMCF",
-      "typ": "C172",
-      "hex": "3d2491",
-      "registrierung": "D-EMCF",
-      "entfernung_km": 17.0,
-      "hoehe_m": 823,
-      "geschwindigkeit_kmh": 206,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-17T14:55:00.849803+00:00",
+  "flugzeuge": []
 }
