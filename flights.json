@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-18T19:11:55.196343+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-18T20:21:10.294587+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EWG49N",
+      "typ": "A319",
+      "hex": "3c5eea",
+      "registrierung": "D-AGWJ",
+      "entfernung_km": 12.8,
+      "hoehe_m": 8778,
+      "geschwindigkeit_kmh": 748,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
