@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-18T14:23:45.724896+00:00",
+  "aktualisiert": "2026-12-18T15:03:06.846077+00:00",
   "flugzeuge": [
     {
-      "flug": "ABA15",
-      "typ": "C172",
-      "hex": "3d1123",
-      "registrierung": "D-EESX",
-      "entfernung_km": 16.9,
-      "hoehe_m": 1600,
-      "geschwindigkeit_kmh": 193,
+      "flug": "SWR74H",
+      "typ": "BCS3",
+      "hex": "502d7b",
+      "registrierung": "YL-ABQ",
+      "entfernung_km": 16.6,
+      "hoehe_m": 7620,
+      "geschwindigkeit_kmh": 726,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
