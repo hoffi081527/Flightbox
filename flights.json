@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-18T04:14:06.269442+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-18T04:56:52.203697+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DLH569",
+      "typ": "B789",
+      "hex": "3c4a14",
+      "registrierung": "D-ABPT",
+      "entfernung_km": 8.9,
+      "hoehe_m": 6568,
+      "geschwindigkeit_kmh": 877,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
