@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-18T23:15:38.476145+00:00",
+  "aktualisiert": "2026-12-18T23:44:11.190724+00:00",
   "flugzeuge": [
     {
-      "flug": "TAY4RQ",
-      "typ": "B738",
-      "hex": "4ca6d6",
-      "registrierung": "EI-FNW",
-      "entfernung_km": 13.7,
-      "hoehe_m": 11582,
-      "geschwindigkeit_kmh": 792,
+      "flug": "THY2SY",
+      "typ": "A21N",
+      "hex": "4bb266",
+      "registrierung": "TC-LSF",
+      "entfernung_km": 17.0,
+      "hoehe_m": 10058,
+      "geschwindigkeit_kmh": 865,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
