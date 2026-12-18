@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-18T05:30:32.847077+00:00",
-  "flugzeuge": [
-    {
-      "flug": "ETH700",
-      "typ": "A35K",
-      "hex": "040241",
-      "registrierung": "ET-BAX",
-      "entfernung_km": 16.9,
-      "hoehe_m": 12192,
-      "geschwindigkeit_kmh": 909,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-18T06:10:11.632926+00:00",
+  "flugzeuge": []
 }
