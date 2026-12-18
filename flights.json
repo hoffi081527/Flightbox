@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-18T11:59:42.314470+00:00",
+  "aktualisiert": "2026-12-18T12:41:06.228522+00:00",
   "flugzeuge": [
     {
-      "flug": "PGT22TV",
-      "typ": "A21N",
-      "hex": "4bc882",
-      "registrierung": "TC-RDB",
-      "entfernung_km": 13.4,
-      "hoehe_m": 10660,
-      "geschwindigkeit_kmh": 840,
+      "flug": "CHZ601",
+      "typ": "B763",
+      "hex": "4d24c0",
+      "registrierung": "9H-CAC",
+      "entfernung_km": 7.1,
+      "hoehe_m": 12192,
+      "geschwindigkeit_kmh": 837,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
