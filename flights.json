@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-18T04:56:52.203697+00:00",
+  "aktualisiert": "2026-12-18T05:30:32.847077+00:00",
   "flugzeuge": [
     {
-      "flug": "DLH569",
-      "typ": "B789",
-      "hex": "3c4a14",
-      "registrierung": "D-ABPT",
-      "entfernung_km": 8.9,
-      "hoehe_m": 6568,
-      "geschwindigkeit_kmh": 877,
+      "flug": "ETH700",
+      "typ": "A35K",
+      "hex": "040241",
+      "registrierung": "ET-BAX",
+      "entfernung_km": 16.9,
+      "hoehe_m": 12192,
+      "geschwindigkeit_kmh": 909,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
