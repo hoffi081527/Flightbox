@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-18T07:58:42.365678+00:00",
-  "flugzeuge": [
-    {
-      "flug": "KLC1827",
-      "typ": "E190",
-      "hex": "485207",
-      "registrierung": "PH-EXF",
-      "entfernung_km": 10.3,
-      "hoehe_m": 3993,
-      "geschwindigkeit_kmh": 593,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-18T08:42:52.916058+00:00",
+  "flugzeuge": []
 }
