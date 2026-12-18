@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-18T22:53:48.517625+00:00",
+  "aktualisiert": "2026-12-18T23:15:38.476145+00:00",
   "flugzeuge": [
     {
-      "flug": "GFA006",
-      "typ": "B789",
-      "hex": "894098",
-      "registrierung": "A9C-FG",
-      "entfernung_km": 13.4,
-      "hoehe_m": 11278,
-      "geschwindigkeit_kmh": 937,
+      "flug": "TAY4RQ",
+      "typ": "B738",
+      "hex": "4ca6d6",
+      "registrierung": "EI-FNW",
+      "entfernung_km": 13.7,
+      "hoehe_m": 11582,
+      "geschwindigkeit_kmh": 792,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
