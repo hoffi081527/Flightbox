@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-18T20:21:10.294587+00:00",
+  "aktualisiert": "2026-12-18T20:56:19.906967+00:00",
   "flugzeuge": [
     {
-      "flug": "EWG49N",
-      "typ": "A319",
-      "hex": "3c5eea",
-      "registrierung": "D-AGWJ",
-      "entfernung_km": 12.8,
-      "hoehe_m": 8778,
-      "geschwindigkeit_kmh": 748,
+      "flug": "BCS4620",
+      "typ": "B752",
+      "hex": "440bcc",
+      "registrierung": "OE-LNU",
+      "entfernung_km": 13.7,
+      "hoehe_m": 5372,
+      "geschwindigkeit_kmh": 702,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
