@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-18T13:35:08.145383+00:00",
+  "aktualisiert": "2026-12-18T14:23:45.724896+00:00",
   "flugzeuge": [
     {
-      "flug": "EZY94FV",
-      "typ": "A320",
-      "hex": "406544",
-      "registrierung": "G-EZUK",
-      "entfernung_km": 9.8,
-      "hoehe_m": 11582,
-      "geschwindigkeit_kmh": 772,
+      "flug": "ABA15",
+      "typ": "C172",
+      "hex": "3d1123",
+      "registrierung": "D-EESX",
+      "entfernung_km": 16.9,
+      "hoehe_m": 1600,
+      "geschwindigkeit_kmh": 193,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
