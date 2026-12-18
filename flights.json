@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-18T15:37:54.341994+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-18T16:14:41.155035+00:00",
+  "flugzeuge": [
+    {
+      "flug": "TOM153",
+      "typ": "B788",
+      "hex": "406d70",
+      "registrierung": "G-TUII",
+      "entfernung_km": 8.1,
+      "hoehe_m": 13106,
+      "geschwindigkeit_kmh": 879,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "EZY83UK",
+      "typ": "A20N",
+      "hex": "407a06",
+      "registrierung": "G-UZLM",
+      "entfernung_km": 20.0,
+      "hoehe_m": 11285,
+      "geschwindigkeit_kmh": 834,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
