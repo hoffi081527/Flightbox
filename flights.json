@@ -1,4 +1,50 @@
 {
-  "aktualisiert": "2026-12-18T17:20:34.953366+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-18T17:51:16.786595+00:00",
+  "flugzeuge": [
+    {
+      "flug": "LGL9737",
+      "typ": "DH8D",
+      "hex": "4d00c6",
+      "registrierung": "LX-LGE",
+      "entfernung_km": 2.5,
+      "hoehe_m": 7010,
+      "geschwindigkeit_kmh": 625,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "DEPMJ",
+      "typ": "SR20",
+      "hex": "3d2d85",
+      "registrierung": "D-EPMJ",
+      "entfernung_km": 16.3,
+      "hoehe_m": 1844,
+      "geschwindigkeit_kmh": 267,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "DLH1K",
+      "typ": "E190",
+      "hex": "3007f2",
+      "registrierung": "I-JENE",
+      "entfernung_km": 18.4,
+      "hoehe_m": 6142,
+      "geschwindigkeit_kmh": 752,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
