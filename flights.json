@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-18T18:21:12.950509+00:00",
-  "flugzeuge": [
-    {
-      "flug": "THY6VQ",
-      "typ": "A359",
-      "hex": "4bb0e5",
-      "registrierung": "TC-LGE",
-      "entfernung_km": 11.0,
-      "hoehe_m": 11887,
-      "geschwindigkeit_kmh": 954,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-18T19:11:55.196343+00:00",
+  "flugzeuge": []
 }
