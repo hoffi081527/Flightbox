@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-18T12:41:06.228522+00:00",
+  "aktualisiert": "2026-12-18T13:35:08.145383+00:00",
   "flugzeuge": [
     {
-      "flug": "CHZ601",
-      "typ": "B763",
-      "hex": "4d24c0",
-      "registrierung": "9H-CAC",
-      "entfernung_km": 7.1,
-      "hoehe_m": 12192,
-      "geschwindigkeit_kmh": 837,
+      "flug": "EZY94FV",
+      "typ": "A320",
+      "hex": "406544",
+      "registrierung": "G-EZUK",
+      "entfernung_km": 9.8,
+      "hoehe_m": 11582,
+      "geschwindigkeit_kmh": 772,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
