@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-18T16:48:39.931666+00:00",
-  "flugzeuge": [
-    {
-      "flug": "EWG3KA",
-      "typ": "A321",
-      "hex": "3c6491",
-      "registrierung": "D-AIDQ",
-      "entfernung_km": 6.5,
-      "hoehe_m": 11285,
-      "geschwindigkeit_kmh": 807,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-18T17:20:34.953366+00:00",
+  "flugzeuge": []
 }
