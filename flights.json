@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-18T08:42:52.916058+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-18T09:27:23.299075+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DEPMJ",
+      "typ": "SR20",
+      "hex": "3d2d85",
+      "registrierung": "D-EPMJ",
+      "entfernung_km": 16.2,
+      "hoehe_m": 1151,
+      "geschwindigkeit_kmh": 304,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
