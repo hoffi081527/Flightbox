@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-18T23:44:11.190724+00:00",
-  "flugzeuge": [
-    {
-      "flug": "THY2SY",
-      "typ": "A21N",
-      "hex": "4bb266",
-      "registrierung": "TC-LSF",
-      "entfernung_km": 17.0,
-      "hoehe_m": 10058,
-      "geschwindigkeit_kmh": 865,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-19T00:12:24.951781+00:00",
+  "flugzeuge": []
 }
