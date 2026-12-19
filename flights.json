@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-19T17:41:49.878517+00:00",
+  "aktualisiert": "2026-12-19T18:05:32.951256+00:00",
   "flugzeuge": [
     {
-      "flug": "BAW65LG",
-      "typ": "A21N",
-      "hex": "408400",
-      "registrierung": "G-TNEK",
-      "entfernung_km": 6.7,
-      "hoehe_m": 10363,
-      "geschwindigkeit_kmh": 813,
+      "flug": "RYR35RC",
+      "typ": "B38M",
+      "hex": "4cae65",
+      "registrierung": "EI-IJP",
+      "entfernung_km": 19.7,
+      "hoehe_m": 11582,
+      "geschwindigkeit_kmh": 805,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
