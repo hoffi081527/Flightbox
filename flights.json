@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-19T18:05:32.951256+00:00",
-  "flugzeuge": [
-    {
-      "flug": "RYR35RC",
-      "typ": "B38M",
-      "hex": "4cae65",
-      "registrierung": "EI-IJP",
-      "entfernung_km": 19.7,
-      "hoehe_m": 11582,
-      "geschwindigkeit_kmh": 805,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-19T18:40:08.822365+00:00",
+  "flugzeuge": []
 }
