@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-19T22:56:09.590842+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-19T23:16:10.478569+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EZY19LY",
+      "typ": "A320",
+      "hex": "406d95",
+      "registrierung": "G-EZOP",
+      "entfernung_km": 10.0,
+      "hoehe_m": 11582,
+      "geschwindigkeit_kmh": 811,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "TCFKN",
+      "typ": "GLF6",
+      "hex": "4b996e",
+      "registrierung": "TC-FKN",
+      "entfernung_km": 14.5,
+      "hoehe_m": 13716,
+      "geschwindigkeit_kmh": 940,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
