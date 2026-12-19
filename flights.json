@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-19T21:10:14.108180+00:00",
+  "aktualisiert": "2026-12-19T21:37:28.808725+00:00",
   "flugzeuge": [
     {
-      "flug": "DFC53T",
-      "typ": "Unbekannt",
-      "hex": "49d6d7",
-      "registrierung": "",
-      "entfernung_km": 16.7,
-      "hoehe_m": 12497,
-      "geschwindigkeit_kmh": 938,
+      "flug": "CHX11",
+      "typ": "EC45",
+      "hex": "3e0fea",
+      "registrierung": "D-HXFM",
+      "entfernung_km": 19.0,
+      "hoehe_m": 381,
+      "geschwindigkeit_kmh": 7,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
