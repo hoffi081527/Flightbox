@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-12-19T12:08:31.443782+00:00",
-  "flugzeuge": [
-    {
-      "flug": "RYR88ZA",
-      "typ": "B38M",
-      "hex": "4cadbe",
-      "registrierung": "EI-IGL",
-      "entfernung_km": 10.3,
-      "hoehe_m": 10767,
-      "geschwindigkeit_kmh": 856,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "DGWBC",
-      "typ": "DA42",
-      "hex": "3dc82c",
-      "registrierung": "D-GWBC",
-      "entfernung_km": 11.1,
-      "hoehe_m": 952,
-      "geschwindigkeit_kmh": 287,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-19T12:49:25.865969+00:00",
+  "flugzeuge": []
 }
