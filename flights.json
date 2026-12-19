@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-19T05:57:21.337359+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-19T06:31:41.470379+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EWG5P",
+      "typ": "A319",
+      "hex": "3c48f1",
+      "registrierung": "D-ABGQ",
+      "entfernung_km": 14.8,
+      "hoehe_m": 11285,
+      "geschwindigkeit_kmh": 825,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
