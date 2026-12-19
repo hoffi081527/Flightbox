@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-19T06:31:41.470379+00:00",
+  "aktualisiert": "2026-12-19T07:26:23.337717+00:00",
   "flugzeuge": [
     {
-      "flug": "EWG5P",
-      "typ": "A319",
-      "hex": "3c48f1",
-      "registrierung": "D-ABGQ",
-      "entfernung_km": 14.8,
-      "hoehe_m": 11285,
-      "geschwindigkeit_kmh": 825,
+      "flug": "BBB12P",
+      "typ": "GL5T",
+      "hex": "45dacf",
+      "registrierung": "OY-VVO",
+      "entfernung_km": 14.2,
+      "hoehe_m": 9700,
+      "geschwindigkeit_kmh": 850,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
