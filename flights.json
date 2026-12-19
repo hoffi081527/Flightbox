@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-19T12:49:25.865969+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-19T13:27:12.662327+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DEKPT",
+      "typ": "C172",
+      "hex": "3d20a9",
+      "registrierung": "D-EKPT",
+      "entfernung_km": 5.6,
+      "hoehe_m": 1189,
+      "geschwindigkeit_kmh": 265,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "EDW39YD",
+      "typ": "A320",
+      "hex": "4b161f",
+      "registrierung": "HB-IJV",
+      "entfernung_km": 13.8,
+      "hoehe_m": 9495,
+      "geschwindigkeit_kmh": 770,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
