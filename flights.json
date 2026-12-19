@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-19T16:51:22.960109+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-19T17:15:13.946019+00:00",
+  "flugzeuge": [
+    {
+      "flug": "KAC102",
+      "typ": "B77W",
+      "hex": "706058",
+      "registrierung": "9K-AOE",
+      "entfernung_km": 16.6,
+      "hoehe_m": 10058,
+      "geschwindigkeit_kmh": 912,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
