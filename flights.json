@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-19T20:43:10.873231+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-19T21:10:14.108180+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DFC53T",
+      "typ": "Unbekannt",
+      "hex": "49d6d7",
+      "registrierung": "",
+      "entfernung_km": 16.7,
+      "hoehe_m": 12497,
+      "geschwindigkeit_kmh": 938,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
