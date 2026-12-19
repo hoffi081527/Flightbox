@@ -1,4 +1,50 @@
 {
-  "aktualisiert": "2026-12-19T09:14:03.228582+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-19T09:46:41.094816+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DGWBC",
+      "typ": "DA42",
+      "hex": "3dc82c",
+      "registrierung": "D-GWBC",
+      "entfernung_km": 0.6,
+      "hoehe_m": 1181,
+      "geschwindigkeit_kmh": 324,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "SXS4TH",
+      "typ": "B38M",
+      "hex": "4bcd83",
+      "registrierung": "TC-SLC",
+      "entfernung_km": 11.1,
+      "hoehe_m": 12200,
+      "geschwindigkeit_kmh": 786,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "AEE6AV",
+      "typ": "A21N",
+      "hex": "46b824",
+      "registrierung": "SX-NAD",
+      "entfernung_km": 16.6,
+      "hoehe_m": 10965,
+      "geschwindigkeit_kmh": 785,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
