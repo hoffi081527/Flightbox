@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-19T18:40:08.822365+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-19T19:17:52.004266+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DLH3K",
+      "typ": "E190",
+      "hex": "3009b2",
+      "registrierung": "I-JENK",
+      "entfernung_km": 13.5,
+      "hoehe_m": 5822,
+      "geschwindigkeit_kmh": 766,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
