@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-19T07:26:23.337717+00:00",
-  "flugzeuge": [
-    {
-      "flug": "BBB12P",
-      "typ": "GL5T",
-      "hex": "45dacf",
-      "registrierung": "OY-VVO",
-      "entfernung_km": 14.2,
-      "hoehe_m": 9700,
-      "geschwindigkeit_kmh": 850,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-19T08:05:07.100811+00:00",
+  "flugzeuge": []
 }
