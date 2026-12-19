@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-19T03:43:42.003086+00:00",
-  "flugzeuge": [
-    {
-      "flug": "AFR257",
-      "typ": "B77W",
-      "hex": "3965a4",
-      "registrierung": "F-GZNE",
-      "entfernung_km": 10.0,
-      "hoehe_m": 10973,
-      "geschwindigkeit_kmh": 821,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-19T04:20:43.054829+00:00",
+  "flugzeuge": []
 }
