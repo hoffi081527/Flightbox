@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-12-20T17:33:02.118180+00:00",
-  "flugzeuge": [
-    {
-      "flug": "DESAE",
-      "typ": "C172",
-      "hex": "3d3434",
-      "registrierung": "D-ESAE",
-      "entfernung_km": 16.0,
-      "hoehe_m": 1494,
-      "geschwindigkeit_kmh": 229,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "DGAAA",
-      "typ": "DA42",
-      "hex": "3d8df8",
-      "registrierung": "D-GAAA",
-      "entfernung_km": 17.8,
-      "hoehe_m": 1684,
-      "geschwindigkeit_kmh": 259,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-20T18:13:16.013681+00:00",
+  "flugzeuge": []
 }
