@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-20T20:00:59.694037+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-20T20:48:32.763000+00:00",
+  "flugzeuge": [
+    {
+      "flug": "SWR1055",
+      "typ": "A320",
+      "hex": "4b1618",
+      "registrierung": "HB-IJO",
+      "entfernung_km": 5.9,
+      "hoehe_m": 8672,
+      "geschwindigkeit_kmh": 683,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
