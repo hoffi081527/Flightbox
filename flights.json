@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-20T18:56:14.772509+00:00",
+  "aktualisiert": "2026-12-20T19:31:37.687515+00:00",
   "flugzeuge": [
     {
-      "flug": "ELY317",
-      "typ": "B772",
-      "hex": "738071",
-      "registrierung": "4X-ECA",
-      "entfernung_km": 2.5,
-      "hoehe_m": 10973,
-      "geschwindigkeit_kmh": 886,
+      "flug": "DLH73F",
+      "typ": "A320",
+      "hex": "3c6758",
+      "registrierung": "D-AIZX",
+      "entfernung_km": 15.3,
+      "hoehe_m": 6561,
+      "geschwindigkeit_kmh": 800,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
