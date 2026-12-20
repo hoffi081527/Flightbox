@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-20T11:51:53.796002+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-20T12:18:39.727074+00:00",
+  "flugzeuge": [
+    {
+      "flug": "OEFSR",
+      "typ": "C525",
+      "hex": "4402e2",
+      "registrierung": "OE-FSR",
+      "entfernung_km": 17.4,
+      "hoehe_m": 7696,
+      "geschwindigkeit_kmh": 567,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
