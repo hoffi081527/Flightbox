@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-20T02:08:46.965524+00:00",
-  "flugzeuge": [
-    {
-      "flug": "WUK6NX",
-      "typ": "A21N",
-      "hex": "40805d",
-      "registrierung": "G-WUND",
-      "entfernung_km": 15.7,
-      "hoehe_m": 11590,
-      "geschwindigkeit_kmh": 789,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "https://t.plnspttrs.net/10686/2019900_4d2235a72b_280.jpg",
-      "fotograf": "Jost Gruchel",
-      "foto_link": "https://www.planespotters.net/photo/2019900/g-wund-wizz-air-uk-airbus-a321-271nx?utm_source=api"
-    }
-  ]
+  "aktualisiert": "2026-12-20T02:44:32.723477+00:00",
+  "flugzeuge": []
 }
