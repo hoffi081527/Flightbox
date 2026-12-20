@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-20T06:10:53.132698+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-20T06:56:35.409550+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DLH01E",
+      "typ": "A320",
+      "hex": "3c6759",
+      "registrierung": "D-AIZY",
+      "entfernung_km": 16.2,
+      "hoehe_m": 5418,
+      "geschwindigkeit_kmh": 694,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "https://t.plnspttrs.net/22874/1976070_fa82a2e41f_280.jpg",
+      "fotograf": "Jakob Käppler",
+      "foto_link": "https://www.planespotters.net/photo/1976070/d-aizy-lufthansa-airbus-a320-214-wl?utm_source=api"
+    }
+  ]
 }
