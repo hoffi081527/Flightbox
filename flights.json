@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-20T07:41:00.630895+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-20T08:21:46.810922+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DFACT",
+      "typ": "TBM9",
+      "hex": "3d4997",
+      "registrierung": "D-FACT",
+      "entfernung_km": 8.9,
+      "hoehe_m": 9144,
+      "geschwindigkeit_kmh": 597,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
