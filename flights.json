@@ -1,4 +1,50 @@
 {
-  "aktualisiert": "2026-12-21T11:18:52.868904+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-21T12:00:08.091665+00:00",
+  "flugzeuge": [
+    {
+      "flug": "AEE4BT",
+      "typ": "A21N",
+      "hex": "46b838",
+      "registrierung": "SX-NAX",
+      "entfernung_km": 14.7,
+      "hoehe_m": 10668,
+      "geschwindigkeit_kmh": 873,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "EWG77H",
+      "typ": "A320",
+      "hex": "4d2418",
+      "registrierung": "9H-EWH",
+      "entfernung_km": 17.5,
+      "hoehe_m": 11285,
+      "geschwindigkeit_kmh": 824,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "RYR9PP",
+      "typ": "B38M",
+      "hex": "4cad64",
+      "registrierung": "EI-HMY",
+      "entfernung_km": 18.3,
+      "hoehe_m": 11887,
+      "geschwindigkeit_kmh": 841,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
