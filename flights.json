@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-20T23:58:54.690608+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-21T01:02:03.184467+00:00",
+  "flugzeuge": [
+    {
+      "flug": "ABD5027",
+      "typ": "B744",
+      "hex": "4cc45a",
+      "registrierung": "TF-AMP",
+      "entfernung_km": 19.0,
+      "hoehe_m": 9449,
+      "geschwindigkeit_kmh": 890,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
