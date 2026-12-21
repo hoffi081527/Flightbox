@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-21T23:07:07.297672+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-21T23:39:38.119973+00:00",
+  "flugzeuge": [
+    {
+      "flug": "ICL889",
+      "typ": "B744",
+      "hex": "738c0b",
+      "registrierung": "4X-ICK",
+      "entfernung_km": 17.4,
+      "hoehe_m": 10973,
+      "geschwindigkeit_kmh": 845,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
