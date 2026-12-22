@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-22T13:59:11.354253+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-22T20:15:27.137067+00:00",
+  "flugzeuge": [
+    {
+      "flug": "CGF2321",
+      "typ": "B733",
+      "hex": "02a2c0",
+      "registrierung": "TS-IWA",
+      "entfernung_km": 15.1,
+      "hoehe_m": 9754,
+      "geschwindigkeit_kmh": 749,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "LZB408",
+      "typ": "BCS3",
+      "hex": "452122",
+      "registrierung": "LZ-LON",
+      "entfernung_km": 19.1,
+      "hoehe_m": 11278,
+      "geschwindigkeit_kmh": 870,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
