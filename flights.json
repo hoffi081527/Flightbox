@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-22T02:50:07.503825+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-22T03:33:24.795742+00:00",
+  "flugzeuge": [
+    {
+      "flug": "BCS198",
+      "typ": "A306",
+      "hex": "3c5429",
+      "registrierung": "D-AEAI",
+      "entfernung_km": 9.1,
+      "hoehe_m": 10676,
+      "geschwindigkeit_kmh": 804,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "AFR381",
+      "typ": "B789",
+      "hex": "39c429",
+      "registrierung": "F-HRBJ",
+      "entfernung_km": 11.4,
+      "hoehe_m": 11575,
+      "geschwindigkeit_kmh": 885,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
