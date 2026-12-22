@@ -1,14 +1,14 @@
 {
-  "aktualisiert": "2026-12-22T07:52:37.754505+00:00",
+  "aktualisiert": "2026-12-22T08:39:28.444305+00:00",
   "flugzeuge": [
     {
-      "flug": "VLG26HN",
-      "typ": "A320",
-      "hex": "3443d3",
-      "registrierung": "EC-LVO",
-      "entfernung_km": 16.4,
-      "hoehe_m": 11582,
-      "geschwindigkeit_kmh": 815,
+      "flug": "AEE2BR",
+      "typ": "A21N",
+      "hex": "46b838",
+      "registrierung": "SX-NAX",
+      "entfernung_km": 8.1,
+      "hoehe_m": 10980,
+      "geschwindigkeit_kmh": 823,
       "status": "In der Luft",
       "start": "Unbekannt",
       "ziel": "Unbekannt",
