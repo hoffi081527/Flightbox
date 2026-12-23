@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-23T00:30:36.193913+00:00",
-  "flugzeuge": [
-    {
-      "flug": "MSR524",
-      "typ": "A332",
-      "hex": "0100a4",
-      "registrierung": "SU-GCG",
-      "entfernung_km": 8.9,
-      "hoehe_m": 11582,
-      "geschwindigkeit_kmh": 804,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-23T06:25:40.299374+00:00",
+  "flugzeuge": []
 }
