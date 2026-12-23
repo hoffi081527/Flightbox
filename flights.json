@@ -1,4 +1,50 @@
 {
-  "aktualisiert": "2026-12-23T14:09:48.684801+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-23T19:55:22.899430+00:00",
+  "flugzeuge": [
+    {
+      "flug": "RYR13QQ",
+      "typ": "A320",
+      "hex": "4d22b9",
+      "registrierung": "9H-LOT",
+      "entfernung_km": 9.3,
+      "hoehe_m": 10660,
+      "geschwindigkeit_kmh": 914,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "SWR49K",
+      "typ": "E290",
+      "hex": "4b028e",
+      "registrierung": "HB-AZE",
+      "entfernung_km": 9.7,
+      "hoehe_m": 8565,
+      "geschwindigkeit_kmh": 915,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "SWR1C",
+      "typ": "E195",
+      "hex": "4b19ef",
+      "registrierung": "HB-JVJ",
+      "entfernung_km": 16.5,
+      "hoehe_m": 8146,
+      "geschwindigkeit_kmh": 895,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
