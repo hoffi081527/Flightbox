@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-24T03:56:32.349984+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-24T11:07:28.367637+00:00",
+  "flugzeuge": [
+    {
+      "flug": "DFBWG",
+      "typ": "PC12",
+      "hex": "3d4e36",
+      "registrierung": "D-FBWG",
+      "entfernung_km": 7.0,
+      "hoehe_m": 2743,
+      "geschwindigkeit_kmh": 409,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
