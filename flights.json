@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-25T09:25:14.662347+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-25T16:43:17.214194+00:00",
+  "flugzeuge": [
+    {
+      "flug": "EWG3KA",
+      "typ": "A21N",
+      "hex": "3c54a4",
+      "registrierung": "D-AEED",
+      "entfernung_km": 3.1,
+      "hoehe_m": 11278,
+      "geschwindigkeit_kmh": 906,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
