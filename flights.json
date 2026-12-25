@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-24T22:11:54.461961+00:00",
-  "flugzeuge": [
-    {
-      "flug": "FDX7D",
-      "typ": "B77L",
-      "hex": "abd30f",
-      "registrierung": "N861FD",
-      "entfernung_km": 14.8,
-      "hoehe_m": 10363,
-      "geschwindigkeit_kmh": 845,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-25T02:31:56.076750+00:00",
+  "flugzeuge": []
 }
