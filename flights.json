@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-26T19:00:07.212619+00:00",
-  "flugzeuge": [
-    {
-      "flug": "SVA117",
-      "typ": "B789",
-      "hex": "710411",
-      "registrierung": "HZ-AR22",
-      "entfernung_km": 18.6,
-      "hoehe_m": 10973,
-      "geschwindigkeit_kmh": 847,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-26T22:39:53.541703+00:00",
+  "flugzeuge": []
 }
