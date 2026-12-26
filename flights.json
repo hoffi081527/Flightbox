@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-26T01:43:17.367758+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-26T07:49:47.394724+00:00",
+  "flugzeuge": [
+    {
+      "flug": "KLC1827",
+      "typ": "E75L",
+      "hex": "4853f4",
+      "registrierung": "PH-EXJ",
+      "entfernung_km": 18.0,
+      "hoehe_m": 3665,
+      "geschwindigkeit_kmh": 632,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
