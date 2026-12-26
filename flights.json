@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-25T21:37:58.869157+00:00",
-  "flugzeuge": [
-    {
-      "flug": "SWR48E",
-      "typ": "BCS3",
-      "hex": "4b180c",
-      "registrierung": "HB-JCU",
-      "entfernung_km": 19.0,
-      "hoehe_m": 11217,
-      "geschwindigkeit_kmh": 732,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-26T01:43:17.367758+00:00",
+  "flugzeuge": []
 }
