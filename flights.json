@@ -1,4 +1,20 @@
 {
-  "aktualisiert": "2026-12-27T01:53:52.122534+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-27T07:53:08.917220+00:00",
+  "flugzeuge": [
+    {
+      "flug": "THY3RC",
+      "typ": "A21N",
+      "hex": "4bb27a",
+      "registrierung": "TC-LSZ",
+      "entfernung_km": 12.1,
+      "hoehe_m": 10973,
+      "geschwindigkeit_kmh": 732,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
