@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-27T19:14:45.144742+00:00",
-  "flugzeuge": [
-    {
-      "flug": "EWG7UZ",
-      "typ": "A320",
-      "hex": "3c56ee",
-      "registrierung": "D-AEWN",
-      "entfernung_km": 16.0,
-      "hoehe_m": 8976,
-      "geschwindigkeit_kmh": 1017,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-27T22:52:59.442040+00:00",
+  "flugzeuge": []
 }
