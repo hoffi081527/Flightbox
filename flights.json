@@ -1,20 +1,4 @@
 {
-  "aktualisiert": "2026-12-29T18:43:36.387615+00:00",
-  "flugzeuge": [
-    {
-      "flug": "RYR713A",
-      "typ": "B738",
-      "hex": "48c139",
-      "registrierung": "SP-RKQ",
-      "entfernung_km": 12.8,
-      "hoehe_m": 11278,
-      "geschwindigkeit_kmh": 1014,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-29T23:56:07.839463+00:00",
+  "flugzeuge": []
 }
