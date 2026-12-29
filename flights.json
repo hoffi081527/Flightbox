@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2026-12-29T03:15:31.472011+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2026-12-29T11:04:20.426014+00:00",
+  "flugzeuge": [
+    {
+      "flug": "RUK4FG",
+      "typ": "B738",
+      "hex": "407f0e",
+      "registrierung": "G-RUKJ",
+      "entfernung_km": 4.0,
+      "hoehe_m": 11278,
+      "geschwindigkeit_kmh": 994,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    },
+    {
+      "flug": "SWR731C",
+      "typ": "E195",
+      "hex": "4b19fc",
+      "registrierung": "HB-JVW",
+      "entfernung_km": 16.3,
+      "hoehe_m": 8473,
+      "geschwindigkeit_kmh": 834,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
