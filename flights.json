@@ -1,35 +1,4 @@
 {
-  "aktualisiert": "2026-12-31T15:14:52.503004+00:00",
-  "flugzeuge": [
-    {
-      "flug": "EJU16YH",
-      "typ": "A20N",
-      "hex": "440c34",
-      "registrierung": "OE-LSI",
-      "entfernung_km": 8.8,
-      "hoehe_m": 11895,
-      "geschwindigkeit_kmh": 820,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    },
-    {
-      "flug": "SWR26W",
-      "typ": "BCS3",
-      "hex": "502cc6",
-      "registrierung": "YL-CSA",
-      "entfernung_km": 10.6,
-      "hoehe_m": 10356,
-      "geschwindigkeit_kmh": 745,
-      "status": "In der Luft",
-      "start": "Unbekannt",
-      "ziel": "Unbekannt",
-      "foto": "",
-      "fotograf": "",
-      "foto_link": ""
-    }
-  ]
+  "aktualisiert": "2026-12-31T21:24:46.228621+00:00",
+  "flugzeuge": []
 }
