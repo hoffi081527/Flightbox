@@ -1,4 +1,35 @@
 {
-  "aktualisiert": "2027-01-01T17:32:49.348008+00:00",
-  "flugzeuge": []
+  "aktualisiert": "2027-01-01T22:51:17.294614+00:00",
+  "flugzeuge": [
+    {
+      "flug": "RYR4DA",
+      "typ": "B38M",
+      "hex": "4cae67",
+      "registrierung": "EI-IJS",
+      "entfernung_km": 8.5,
+      "hoehe_m": 11582,
+      "geschwindigkeit_kmh": 719,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "https://t.plnspttrs.net/48028/1866097_2405d2c47b_280.jpg",
+      "fotograf": "John Robert Murdoch",
+      "foto_link": "https://www.planespotters.net/photo/1866097/ei-ijs-ryanair-boeing-737-8200-max?utm_source=api"
+    },
+    {
+      "flug": "CLX7355",
+      "typ": "B748",
+      "hex": "4d0113",
+      "registrierung": "LX-VCJ",
+      "entfernung_km": 15.9,
+      "hoehe_m": 9159,
+      "geschwindigkeit_kmh": 1068,
+      "status": "In der Luft",
+      "start": "Unbekannt",
+      "ziel": "Unbekannt",
+      "foto": "",
+      "fotograf": "",
+      "foto_link": ""
+    }
+  ]
 }
